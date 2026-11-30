@@ -48,7 +48,7 @@ function ProjectResources({
 function ProjectMeta({ entry }: { entry: TimelineEntry }) {
   return (
     <div className="project-meta">
-      <Text as="h3" variant="projectTitle">{entry.title}</Text>
+      <Text as="h3" variant="projectTitle"><a className="project-detail-link" href={`./projects/${encodeURIComponent(entry.id)}.html`}>{entry.title}</a></Text>
       {entry.role || entry.period ? (
         <div className="project-role">
           {entry.role ? (

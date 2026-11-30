@@ -1977,3 +1977,5 @@ a:hover {
     transition-duration: 0.01ms !important;
   }
 }
+
+.project-detail-link { color: inherit; text-decoration: underline; text-decoration-color: #a9b1b6; text-underline-offset: .19em; }

@@ -1,0 +1,23 @@
+// This renderer is also used by the offline career-library editor.
+(function (scope) {
+  const escape = value => String(value ?? '').replace(/[&<>"']/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]))
+  function link(text, href) {
+    return /^https?:\/\//i.test(href || '') ? '<a href="'+escape(href)+'">'+escape(text)+'</a>' : escape(text)
+  }
+  function list(items) {
+    return items?.length ? '<ul>'+items.map(b=>'<li>'+b.segments.map(s=>link(s.text,s.href)).join('')+list(b.children)+'</li>').join('')+'</ul>' : ''
+  }
+  function render(project, cases = [], preview = false) {
+    const {id,title,role,period,description,bullets,stacks,links,awards,url} = project
+    const sources = [...(url ? [{label:'프로젝트 사이트',href:url}] : []),...(links || []),...(awards || [])]
+    const sections = cases.map(c=>'<section><h2>'+escape(c.title)+'</h2>'+c.paragraphs.map(p=>'<p>'+escape(p)+'</p>').join('')+'<p class="refs">'+c.sources.map(s=>link(s.label,s.href)).join(' · ')+'</p></section>').join('')
+    return '<!doctype html><html lang="ko"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>'+escape(title)+' · 이태규</title><style>*{box-sizing:border-box}body{margin:0;background:white;color:#1e2428;font:17px/1.8 system-ui,"Apple SD Gothic Neo",sans-serif;word-break:keep-all;overflow-wrap:anywhere}main{max-width:800px;margin:auto;padding:38px clamp(20px,5vw,48px) 72px}h1,h2{line-height:1.3;letter-spacing:-.035em}h1{font-size:clamp(30px,6vw,48px);margin:40px 0 8px}h2{font-size:23px;margin:0 0 16px}p{margin:10px 0}section{border-top:1px solid #d8dfe1;margin-top:32px;padding-top:26px}.meta,.refs,nav{font-size:14px;color:#46555b}a{color:#16526d;text-underline-offset:.2em}ul{padding-left:1.25em}li+li{margin-top:.5em}li>ul{margin:.5em 0 1em}a:focus-visible{outline:2px solid currentColor}@media print{main{max-width:none}nav{display:none}h2{break-after:avoid}}</style><main>'+
+      (preview?'':'<nav><a href="../#'+escape(encodeURIComponent(id))+'">← 포트폴리오</a></nav>')+
+      '<h1>'+escape(title)+'</h1><p class="meta">'+[role,period].filter(Boolean).map(escape).join(' · ')+'</p><p>'+escape(description)+'</p>'+
+      (stacks?.length?'<p class="meta">'+stacks.map(escape).join(' · ')+'</p>':'')+sections+
+      (bullets?.length?'<section><h2>구현 내용</h2>'+list(bullets)+'</section>':'')+
+      (sources.length?'<section><h2>관련 자료</h2><p>'+sources.map(s=>link(s.label,s.href)).join(' · ')+'</p></section>':'')+'</main></html>'
+  }
+  if (typeof module !== 'undefined' && module.exports) module.exports = render
+  else scope.renderProjectPage = render
+})(globalThis)
