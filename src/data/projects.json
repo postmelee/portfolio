@@ -10,71 +10,264 @@
           "title": "치카치카",
           "role": "Frontend Developer",
           "period": "2020.11.23 - 2021.06.30",
-          "stacks": ["React Native", "TypeScript", "Redux", "React Navigation", "Reanimated", "Firebase Cloud Messaging", "Naver Map", "Swift", "Objective-C", "AWS S3"],
+          "stacks": [
+            "React Native",
+            "TypeScript",
+            "Redux",
+            "React Navigation",
+            "Reanimated",
+            "Firebase Cloud Messaging",
+            "Naver Map",
+            "Swift",
+            "Objective-C",
+            "AWS S3"
+          ],
           "description": "우리동네 치과정보 플랫폼, 치아 이미지 기반 AI 치아 상태 수치화 및 관리 서비스",
           "bullets": [
             {
-              "segments": [{ "text": "iOS 네이티브 사진 선택 모듈 개발로 이미지 로딩 체감 성능 개선" }],
+              "segments": [
+                {
+                  "text": "iOS 네이티브 사진 선택 모듈 개발로 이미지 로딩 체감 성능 개선"
+                }
+              ],
               "children": [
-                { "segments": [{ "text": "Swift + Objective-C 브리지 기반 iOS 네이티브 앨범 UI를 React Native에 연결" }] },
-                { "segments": [{ "text": "Hybrid app framework의 느린 사진 로딩 문제를 native thumbnail caching 방식으로 약 3초에서 약 0.1초 수준으로 개선" }] },
-                { "segments": [{ "text": "성능 개선 경험을 " }, { "text": "react-native-kakao-album", "href": "https://github.com/postmelee/react-native-kakao-album" }, { "text": "으로 모듈화해 공개" }] }
+                {
+                  "segments": [
+                    {
+                      "text": "Swift + Objective-C 브리지 기반 iOS 네이티브 앨범 UI를 React Native에 연결"
+                    }
+                  ]
+                },
+                {
+                  "segments": [
+                    {
+                      "text": "Hybrid app framework의 느린 사진 로딩 문제를 native thumbnail caching 방식으로 약 3초에서 약 0.1초 수준으로 개선"
+                    }
+                  ]
+                },
+                {
+                  "segments": [
+                    {
+                      "text": "성능 개선 경험을 "
+                    },
+                    {
+                      "text": "react-native-kakao-album",
+                      "href": "https://github.com/postmelee/react-native-kakao-album"
+                    },
+                    {
+                      "text": "으로 모듈화해 공개"
+                    }
+                  ]
+                }
               ]
             },
             {
-              "segments": [{ "text": "네이버지도 기반 위치 검색 UX와 오픈소스 라이브러리 기여" }],
+              "segments": [
+                {
+                  "text": "네이버지도 기반 위치 검색 UX와 오픈소스 라이브러리 기여"
+                }
+              ],
               "children": [
-                { "segments": [{ "text": "Geolocation + NaverMapView + Marker 기반 주변 치과 지도, 마커 포커싱, 리스트/캐러셀 동기화 UX 구현" }] },
-                { "segments": [{ "text": "영업시간, 요일, 휴일, 주차, 전문의, 야간진료 등 다중 필터와 지도 중심 좌표 기반 주변 치과 조회 API 연동" }] },
-                { "segments": [{ "text": "QuadFlask/react-native-naver-map", "href": "https://github.com/QuadFlask/react-native-naver-map" }, { "text": " 사용 중 필요한 iOS marker 확장값을 " }, { "text": "PR #70", "href": "https://github.com/QuadFlask/react-native-naver-map/pull/70" }, { "text": "으로 기여" }] }
+                {
+                  "segments": [
+                    {
+                      "text": "Geolocation + NaverMapView + Marker 기반 주변 치과 지도, 마커 포커싱, 리스트/캐러셀 동기화 UX 구현"
+                    }
+                  ]
+                },
+                {
+                  "segments": [
+                    {
+                      "text": "영업시간, 요일, 휴일, 주차, 전문의, 야간진료 등 다중 필터와 지도 중심 좌표 기반 주변 치과 조회 API 연동"
+                    }
+                  ]
+                },
+                {
+                  "segments": [
+                    {
+                      "text": "QuadFlask/react-native-naver-map",
+                      "href": "https://github.com/QuadFlask/react-native-naver-map"
+                    },
+                    {
+                      "text": " 사용 중 필요한 iOS marker 확장값을 "
+                    },
+                    {
+                      "text": "PR #70",
+                      "href": "https://github.com/QuadFlask/react-native-naver-map/pull/70"
+                    },
+                    {
+                      "text": "으로 기여"
+                    }
+                  ]
+                }
               ]
             },
             {
-              "segments": [{ "text": "React Native TextInput을 깊게 커스텀한 게시글 작성 경험" }],
+              "segments": [
+                {
+                  "text": "React Native TextInput을 깊게 커스텀한 게시글 작성 경험"
+                }
+              ],
               "children": [
-                { "segments": [{ "text": "글 작성 중 커서 위치를 기준으로 해시태그 추천/삽입 UX를 구현하고, 저장된 해시태그를 게시글 본문 안에서 렌더링" }] },
-                { "segments": [{ "text": "게시글 작성/수정/삭제, 상세, 댓글, 좋아요, 스크랩 API를 연결하고 여러 목록에 중복 노출되는 게시글 상태를 Redux reducer에서 동기화" }] }
+                {
+                  "segments": [
+                    {
+                      "text": "글 작성 중 커서 위치를 기준으로 해시태그 추천/삽입 UX를 구현하고, 저장된 해시태그를 게시글 본문 안에서 렌더링"
+                    }
+                  ]
+                },
+                {
+                  "segments": [
+                    {
+                      "text": "게시글 작성/수정/삭제, 상세, 댓글, 좋아요, 스크랩 API를 연결하고 여러 목록에 중복 노출되는 게시글 상태를 Redux reducer에서 동기화"
+                    }
+                  ]
+                }
               ]
             },
             {
-              "segments": [{ "text": "App Store 배포까지 포함한 React Native 앱 출시 경험" }],
+              "segments": [
+                {
+                  "text": "App Store 배포까지 포함한 React Native 앱 출시 경험"
+                }
+              ],
               "children": [
-                { "segments": [{ "text": "개발한 주요 기능이 포함된 iOS 앱을 " }, { "text": "App Store" }, { "text": "에 배포" }] },
-                { "segments": [{ "text": "iOS 권한, 네이티브 모듈, 이미지 업로드, push notification 등 실제 배포 환경에서 문제가 되기 쉬운 기능을 함께 검증" }] }
+                {
+                  "segments": [
+                    {
+                      "text": "개발한 주요 기능이 포함된 iOS 앱을 "
+                    },
+                    {
+                      "text": "App Store"
+                    },
+                    {
+                      "text": "에 배포"
+                    }
+                  ]
+                },
+                {
+                  "segments": [
+                    {
+                      "text": "iOS 권한, 네이티브 모듈, 이미지 업로드, push notification 등 실제 배포 환경에서 문제가 되기 쉬운 기능을 함께 검증"
+                    }
+                  ]
+                }
               ]
             },
             {
-              "segments": [{ "text": "복잡한 모바일 화면 흐름과 프로필 인터랙션 구현" }],
+              "segments": [
+                {
+                  "text": "복잡한 모바일 화면 흐름과 프로필 인터랙션 구현"
+                }
+              ],
               "children": [
-                { "segments": [{ "text": "Bottom Tab, Stack, Top Tab, Shared Element Navigation을 조합해 홈, 지도, 리뷰, 커뮤니티, 프로필, 알림 화면 흐름 구현" }] },
-                { "segments": [{ "text": "타 사용자 프로필에서 Reanimated, react-native-tab-view, gesture-handler 기반 collapsible profile header 및 탭별 FlatList scroll offset 동기화 구현" }] },
-                { "segments": [{ "text": "내 정보 수정, 찜한 병원, 예약피드, 작성한 글, 스크랩/좋아요/댓글단 글을 후기글·수다글 단위로 분리해 탐색 가능하게 구성" }] }
+                {
+                  "segments": [
+                    {
+                      "text": "Bottom Tab, Stack, Top Tab, Shared Element Navigation을 조합해 홈, 지도, 리뷰, 커뮤니티, 프로필, 알림 화면 흐름 구현"
+                    }
+                  ]
+                },
+                {
+                  "segments": [
+                    {
+                      "text": "타 사용자 프로필에서 Reanimated, react-native-tab-view, gesture-handler 기반 collapsible profile header 및 탭별 FlatList scroll offset 동기화 구현"
+                    }
+                  ]
+                },
+                {
+                  "segments": [
+                    {
+                      "text": "내 정보 수정, 찜한 병원, 예약피드, 작성한 글, 스크랩/좋아요/댓글단 글을 후기글·수다글 단위로 분리해 탐색 가능하게 구성"
+                    }
+                  ]
+                }
               ]
             },
             {
-              "segments": [{ "text": "Firebase Cloud Messaging 기반 푸시 알림 및 라우팅 구현" }],
+              "segments": [
+                {
+                  "text": "Firebase Cloud Messaging 기반 푸시 알림 및 라우팅 구현"
+                }
+              ],
               "children": [
-                { "segments": [{ "text": "로그인/회원가입 flow에 FCM token을 연동하고 foreground notification 수신 애니메이션 처리" }] },
-                { "segments": [{ "text": "community/review 알림 클릭 시 관련 게시글·리뷰 상세 화면으로 deep link 라우팅" }] }
+                {
+                  "segments": [
+                    {
+                      "text": "로그인/회원가입 flow에 FCM token을 연동하고 foreground notification 수신 애니메이션 처리"
+                    }
+                  ]
+                },
+                {
+                  "segments": [
+                    {
+                      "text": "community/review 알림 클릭 시 관련 게시글·리뷰 상세 화면으로 deep link 라우팅"
+                    }
+                  ]
+                }
               ]
             },
             {
-              "segments": [{ "text": "이미지 업로드와 공용 UI 컴포넌트 모듈화" }],
+              "segments": [
+                {
+                  "text": "이미지 업로드와 공용 UI 컴포넌트 모듈화"
+                }
+              ],
               "children": [
-                { "segments": [{ "text": "CameraRoll/ImagePicker 기반 이미지 선택과 AWS S3 업로드 flow를 프로필, 커뮤니티, 리뷰, 제보 화면에 연결" }] },
-                { "segments": [{ "text": "react-native-gesture-handler + Reanimated 기반 이미지 Pinch Zoom & Pan 컴포넌트 구현" }] },
-                { "segments": [{ "text": "인스타그램 프로필 설정과 유사한 bottom sheet UI를 " }, { "text": "react-native-animated-bottom-sheet", "href": "https://github.com/postmelee/react-native-animated-bottom-sheet" }, { "text": "로 모듈화해 공개" }] }
+                {
+                  "segments": [
+                    {
+                      "text": "CameraRoll/ImagePicker 기반 이미지 선택과 AWS S3 업로드 flow를 프로필, 커뮤니티, 리뷰, 제보 화면에 연결"
+                    }
+                  ]
+                },
+                {
+                  "segments": [
+                    {
+                      "text": "react-native-gesture-handler + Reanimated 기반 이미지 Pinch Zoom & Pan 컴포넌트 구현"
+                    }
+                  ]
+                },
+                {
+                  "segments": [
+                    {
+                      "text": "인스타그램 프로필 설정과 유사한 bottom sheet UI를 "
+                    },
+                    {
+                      "text": "react-native-animated-bottom-sheet",
+                      "href": "https://github.com/postmelee/react-native-animated-bottom-sheet"
+                    },
+                    {
+                      "text": "로 모듈화해 공개"
+                    }
+                  ]
+                }
               ]
             }
           ],
           "links": [
-            { "label": "상세정보(치카치카)", "href": "https://app.notion.com/p/melee/9a0cfbfcc515474da712edb37ba8c3c7?pvs=25" },
-            { "label": "사진 로딩 성능 개선 기록", "href": "https://app.notion.com/p/8c3f10e36f1540cd93babce01a5d3a8e" }
+            {
+              "label": "상세정보(치카치카)",
+              "href": "https://app.notion.com/p/melee/9a0cfbfcc515474da712edb37ba8c3c7?pvs=25"
+            },
+            {
+              "label": "사진 로딩 성능 개선 기록",
+              "href": "https://app.notion.com/p/8c3f10e36f1540cd93babce01a5d3a8e"
+            }
           ],
           "awards": [
-            { "label": "[서울대학교 + 경기도 + 차세대융합기술연구원] 2021 경기도 대학생 융합기술 창업지원", "href": "https://app.notion.com/p/melee/2021-60a27806147e4707a2905afb00de67ad?pvs=25" },
-            { "label": "KVP 5기 장려상", "href": "https://app.notion.com/p/melee/KVP-5-8c0a807a23f147c499f17a946a1d6806?pvs=25" },
-            { "label": "2021 북부 경기문화창조허브 융합콘텐츠 창업지원", "href": "https://app.notion.com/p/melee/2021-55c9ee74dc1a484dbd1499ce76ffd2b7?pvs=25" }
+            {
+              "label": "[서울대학교 + 경기도 + 차세대융합기술연구원] 2021 경기도 대학생 융합기술 창업지원",
+              "href": "https://app.notion.com/p/melee/2021-60a27806147e4707a2905afb00de67ad?pvs=25"
+            },
+            {
+              "label": "KVP 5기 장려상",
+              "href": "https://app.notion.com/p/melee/KVP-5-8c0a807a23f147c499f17a946a1d6806?pvs=25"
+            },
+            {
+              "label": "2021 북부 경기문화창조허브 융합콘텐츠 창업지원",
+              "href": "https://app.notion.com/p/melee/2021-55c9ee74dc1a484dbd1499ce76ffd2b7?pvs=25"
+            }
           ]
         },
         {
@@ -83,45 +276,158 @@
           "role": "Frontend Developer",
           "period": "2021.07.20 - 2021.12.31",
           "description": "입시 컨설팅, 내신/모의고사 성적 분석을 제공하는 Next.js 기반 학원 운영 플랫폼의 프론트엔드 화면과 데이터 연동을 개발·유지보수했습니다.",
-          "stacks": ["React", "Next.js", "JavaScript", "Axios", "Material UI", "Styled Components", "Highcharts", "Chart.js"],
+          "stacks": [
+            "React",
+            "Next.js",
+            "JavaScript",
+            "Axios",
+            "Material UI",
+            "Styled Components",
+            "Highcharts",
+            "Chart.js"
+          ],
           "bullets": [
             {
-              "segments": [{ "text": "실제 사용자와 작업지시자의 실시간 요청·버그에 대응한 운영형 프론트엔드 개발" }],
+              "segments": [
+                {
+                  "text": "실제 사용자와 작업지시자의 실시간 요청·버그에 대응한 운영형 프론트엔드 개발"
+                }
+              ],
               "children": [
-                { "segments": [{ "text": "입시 컨설팅 서비스 특성상 수시로 바뀌는 기획과 화면 요구사항을 도메인별 pages, shared layout, 독립 컴포넌트 단위로 흡수" }] },
-                { "segments": [{ "text": "운영 중 발견되는 입력 오류, 결과 표시, 접근 흐름 문제를 빠르게 수정할 수 있도록 화면 상태와 API 연동 지점을 분리해 관리" }] }
+                {
+                  "segments": [
+                    {
+                      "text": "입시 컨설팅 서비스 특성상 수시로 바뀌는 기획과 화면 요구사항을 도메인별 pages, shared layout, 독립 컴포넌트 단위로 흡수"
+                    }
+                  ]
+                },
+                {
+                  "segments": [
+                    {
+                      "text": "운영 중 발견되는 입력 오류, 결과 표시, 접근 흐름 문제를 빠르게 수정할 수 있도록 화면 상태와 API 연동 지점을 분리해 관리"
+                    }
+                  ]
+                }
               ]
             },
             {
-              "segments": [{ "text": "변경이 잦은 논술 컨설팅 flow를 단계형 wizard 구조로 구현" }],
+              "segments": [
+                {
+                  "text": "변경이 잦은 논술 컨설팅 flow를 단계형 wizard 구조로 구현"
+                }
+              ],
               "children": [
-                { "segments": [{ "text": "문과/이과/의치대 논술 컨설팅을 점수 입력, 최저 등급 확인, 교차지원, 내신 유리 대학, 전형일/학과 선택, 최종 결정 단계로 구성" }] },
-                { "segments": [{ "text": "page title 배열과 step tag 기반 component map으로 단계 구성을 분리해, 단계 추가·순서 변경이 화면 전체 수정으로 번지지 않게 설계" }] },
-                { "segments": [{ "text": "대학 선택 상태를 객체 map으로 관리하고 useMemo로 선택 코드와 최종 대학 데이터를 파생해 단계별 컴포넌트에 전달" }] },
-                { "segments": [{ "text": "단계 이동 전 필수 선택값을 검증하고 추천/제외 대학 결과를 차트와 리스트로 제공" }] }
+                {
+                  "segments": [
+                    {
+                      "text": "문과/이과/의치대 논술 컨설팅을 점수 입력, 최저 등급 확인, 교차지원, 내신 유리 대학, 전형일/학과 선택, 최종 결정 단계로 구성"
+                    }
+                  ]
+                },
+                {
+                  "segments": [
+                    {
+                      "text": "page title 배열과 step tag 기반 component map으로 단계 구성을 분리해, 단계 추가·순서 변경이 화면 전체 수정으로 번지지 않게 설계"
+                    }
+                  ]
+                },
+                {
+                  "segments": [
+                    {
+                      "text": "대학 선택 상태를 객체 map으로 관리하고 useMemo로 선택 코드와 최종 대학 데이터를 파생해 단계별 컴포넌트에 전달"
+                    }
+                  ]
+                },
+                {
+                  "segments": [
+                    {
+                      "text": "단계 이동 전 필수 선택값을 검증하고 추천/제외 대학 결과를 차트와 리스트로 제공"
+                    }
+                  ]
+                }
               ]
             },
             {
-              "segments": [{ "text": "내신/입시 성적 분석 데이터를 비교 가능한 UI로 시각화" }],
+              "segments": [
+                {
+                  "text": "내신/입시 성적 분석 데이터를 비교 가능한 UI로 시각화"
+                }
+              ],
               "children": [
-                { "segments": [{ "text": "Highcharts, Chart.js 기반으로 내신 등급, Z점수, 성적 변화 추이, 합격 진단 데이터를 시각화" }] },
-                { "segments": [{ "text": "과목, 학기, 조합 필터와 chart series 토글을 구현해 복잡한 입시 데이터를 사용자가 비교 가능한 형태로 구성" }] },
-                { "segments": [{ "text": "내신 성적 입력, 수정/삭제 flow를 백엔드 API와 연동하고 입력 상태와 서버 응답을 화면에 반영" }] }
+                {
+                  "segments": [
+                    {
+                      "text": "Highcharts, Chart.js 기반으로 내신 등급, Z점수, 성적 변화 추이, 합격 진단 데이터를 시각화"
+                    }
+                  ]
+                },
+                {
+                  "segments": [
+                    {
+                      "text": "과목, 학기, 조합 필터와 chart series 토글을 구현해 복잡한 입시 데이터를 사용자가 비교 가능한 형태로 구성"
+                    }
+                  ]
+                },
+                {
+                  "segments": [
+                    {
+                      "text": "내신 성적 입력, 수정/삭제 flow를 백엔드 API와 연동하고 입력 상태와 서버 응답을 화면에 반영"
+                    }
+                  ]
+                }
               ]
             },
             {
-              "segments": [{ "text": "Next.js 기반 입시/학원 운영 서비스 화면 구조 개발" }],
+              "segments": [
+                {
+                  "text": "Next.js 기반 입시/학원 운영 서비스 화면 구조 개발"
+                }
+              ],
               "children": [
-                { "segments": [{ "text": "pages 라우팅 기반으로 수시, 정시, 내신, 모의고사, 논술, 마이클래스, 설정, 관리자 도메인 화면 구성" }] },
-                { "segments": [{ "text": "UserAgent 기반으로 데스크톱/모바일 화면을 분기하고, 도메인별 UX를 독립 컴포넌트로 관리" }] },
-                { "segments": [{ "text": "로그인 상태와 회원정보 입력 여부에 따라 Layout, 라우팅, 접근 흐름을 제어하는 전역 앱 구조 구현" }] }
+                {
+                  "segments": [
+                    {
+                      "text": "pages 라우팅 기반으로 수시, 정시, 내신, 모의고사, 논술, 마이클래스, 설정, 관리자 도메인 화면 구성"
+                    }
+                  ]
+                },
+                {
+                  "segments": [
+                    {
+                      "text": "UserAgent 기반으로 데스크톱/모바일 화면을 분기하고, 도메인별 UX를 독립 컴포넌트로 관리"
+                    }
+                  ]
+                },
+                {
+                  "segments": [
+                    {
+                      "text": "로그인 상태와 회원정보 입력 여부에 따라 Layout, 라우팅, 접근 흐름을 제어하는 전역 앱 구조 구현"
+                    }
+                  ]
+                }
               ]
             },
             {
-              "segments": [{ "text": "PostgreSQL 기반 백엔드 API와 프론트엔드 화면 연동" }],
+              "segments": [
+                {
+                  "text": "PostgreSQL 기반 백엔드 API와 프론트엔드 화면 연동"
+                }
+              ],
               "children": [
-                { "segments": [{ "text": "백엔드 개발자가 SQL과 서버 로직으로 구현한 members, gpa, exams 도메인 API를 화면 요구사항에 맞춰 연동" }] },
-                { "segments": [{ "text": "사용자 auth header 기반 조회/저장 요청과 도메인별 API 응답을 프론트 상태와 결합해 운영 중 요청사항에 대응" }] }
+                {
+                  "segments": [
+                    {
+                      "text": "백엔드 개발자가 SQL과 서버 로직으로 구현한 members, gpa, exams 도메인 API를 화면 요구사항에 맞춰 연동"
+                    }
+                  ]
+                },
+                {
+                  "segments": [
+                    {
+                      "text": "사용자 auth header 기반 조회/저장 요청과 도메인별 API 응답을 프론트 상태와 결합해 운영 중 요청사항에 대응"
+                    }
+                  ]
+                }
               ]
             }
           ]
@@ -414,10 +720,17 @@
             {
               "segments": [
                 {
-                  "text": "긴 문서의 첫 화면 표시를 앞당기는 페이지 가상화 구현"
+                  "text": "긴 문서에서 스크롤 후 첫 페이지 표시 시간 단축"
                 }
               ],
               "children": [
+                {
+                  "segments": [
+                    {
+                      "text": "178쪽 문서를 멀리 스크롤했을 때 화면 중앙에 보일 페이지부터 그리도록 바꿨습니다. 비교 실험에서 이동한 위치의 첫 페이지가 나타나기까지 걸린 시간은 중앙값 271.2ms에서 56.5ms로 줄었습니다."
+                    }
+                  ]
+                },
                 {
                   "segments": [
                     {
@@ -697,57 +1010,126 @@
           "period": "2026.06.12 - now",
           "url": "https://github.com/postmelee/codex-usage-analyzer",
           "description": "Codex가 제공하는 계정 사용량을 공식 app-server 프로토콜로 읽어 안정적인 JSON 계약과 CLI·SDK로 제공하는 privacy-first 오픈소스 도구입니다.",
-          "stacks": ["JavaScript", "Node.js", "Codex app-server", "JSON Schema", "npm", "GitHub Actions", "Privacy by Design"],
+          "stacks": [
+            "JavaScript",
+            "Node.js",
+            "Codex app-server",
+            "JSON Schema",
+            "npm",
+            "GitHub Actions",
+            "Privacy by Design"
+          ],
           "bullets": [
             {
-              "segments": [{ "text": "공식 app-server 기반의 계정 단위 사용량 계약 설계" }],
+              "segments": [
+                {
+                  "text": "공식 app-server 기반의 계정 단위 사용량 계약 설계"
+                }
+              ],
               "children": [
                 {
                   "segments": [
-                    { "text": "Codex의 문서화된 " },
-                    { "text": "account/usage/read", "href": "https://github.com/openai/codex/blob/main/codex-rs/app-server/README.md" },
-                    { "text": " 메서드를 호출해 로컬 session 파일 추정 대신 계정 단위 사용량을 조회" }
+                    {
+                      "text": "Codex의 문서화된 "
+                    },
+                    {
+                      "text": "account/usage/read",
+                      "href": "https://github.com/openai/codex/blob/main/codex-rs/app-server/README.md"
+                    },
+                    {
+                      "text": " 메서드를 호출해 로컬 session 파일 추정 대신 계정 단위 사용량을 조회"
+                    }
                   ]
                 },
-                { "segments": [{ "text": "identity-free Account Usage Contract v1, JSON Schema와 SDK를 제공하고 allowlist·null 의미·오류 코드를 고정해 downstream이 안정적으로 소비할 수 있게 구성" }] }
+                {
+                  "segments": [
+                    {
+                      "text": "identity-free Account Usage Contract v1, JSON Schema와 SDK를 제공하고 allowlist·null 의미·오류 코드를 고정해 downstream이 안정적으로 소비할 수 있게 구성"
+                    }
+                  ]
+                }
               ]
             },
             {
-              "segments": [{ "text": "인증과 개인 데이터 경계를 제품 기본값으로 분리" }],
+              "segments": [
+                {
+                  "text": "인증과 개인 데이터 경계를 제품 기본값으로 분리"
+                }
+              ],
               "children": [
-                { "segments": [{ "text": "인증 파일·token·keychain·prompt·response·로컬 session을 직접 읽지 않고, 설치된 Codex process 안에 인증과 서비스 통신을 위임" }] },
-                { "segments": [{ "text": "identity와 활동 insight를 다루는 profile 및 custom pet 기능은 experimental subpath와 명시적 opt-in으로 격리해 stable root SDK 계약을 유지" }] }
+                {
+                  "segments": [
+                    {
+                      "text": "인증 파일·token·keychain·prompt·response·로컬 session을 직접 읽지 않고, 설치된 Codex process 안에 인증과 서비스 통신을 위임"
+                    }
+                  ]
+                },
+                {
+                  "segments": [
+                    {
+                      "text": "identity와 활동 insight를 다루는 profile 및 custom pet 기능은 experimental subpath와 명시적 opt-in으로 격리해 stable root SDK 계약을 유지"
+                    }
+                  ]
+                }
               ]
             },
             {
-              "segments": [{ "text": "의존성 없는 npm CLI와 검증 가능한 release pipeline 운영" }],
+              "segments": [
+                {
+                  "text": "의존성 없는 npm CLI와 검증 가능한 release pipeline 운영"
+                }
+              ],
               "children": [
                 {
                   "segments": [
-                    { "text": "runtime dependency 0을 유지하면서 " },
-                    { "text": "v0.4.1", "href": "https://www.npmjs.com/package/codex-usage-analyzer" },
-                    { "text": "을 배포하고, 178개 regression test와 28-file package artifact로 공개 계약을 검증" }
+                    {
+                      "text": "runtime dependency 0을 유지하면서 "
+                    },
+                    {
+                      "text": "v0.4.1",
+                      "href": "https://www.npmjs.com/package/codex-usage-analyzer"
+                    },
+                    {
+                      "text": "을 배포하고, 178개 regression test와 28-file package artifact로 공개 계약을 검증"
+                    }
                   ]
                 },
                 {
                   "segments": [
-                    { "text": "GitHub Actions OIDC Trusted Publishing과 release preflight를 구성하고 " },
-                    { "text": "PR #55", "href": "https://github.com/postmelee/codex-usage-analyzer/pull/55" },
-                    { "text": "에서 version surface·package allowlist·stable/experimental 경계를 확인" }
+                    {
+                      "text": "GitHub Actions OIDC Trusted Publishing과 release preflight를 구성하고 "
+                    },
+                    {
+                      "text": "PR #55",
+                      "href": "https://github.com/postmelee/codex-usage-analyzer/pull/55"
+                    },
+                    {
+                      "text": "에서 version surface·package allowlist·stable/experimental 경계를 확인"
+                    }
                   ]
                 },
                 {
                   "segments": [
-                    { "text": "OpenAI " },
-                    { "text": "Codex for Open Source", "href": "https://developers.openai.com/community/codex-for-oss" },
-                    { "text": " 프로그램의 지원을 받아 유지보수" }
+                    {
+                      "text": "OpenAI "
+                    },
+                    {
+                      "text": "Codex for Open Source",
+                      "href": "https://developers.openai.com/community/codex-for-oss"
+                    },
+                    {
+                      "text": " 프로그램의 지원을 받아 유지보수"
+                    }
                   ]
                 }
               ]
             }
           ],
           "links": [
-            { "label": "npm", "href": "https://www.npmjs.com/package/codex-usage-analyzer" }
+            {
+              "label": "npm",
+              "href": "https://www.npmjs.com/package/codex-usage-analyzer"
+            }
           ]
         },
         {
@@ -759,33 +1141,97 @@
           "period": "2026.07.28 - now",
           "url": "https://github.com/postmelee/codex-usage-profile",
           "description": "Codex 계정 사용량을 private-by-default 프로필과 안정적인 GitHub README 카드로 발행·공유할 수 있게 만든 오픈소스 웹 서비스와 CLI입니다.",
-          "stacks": ["React", "Vite", "Node.js", "PostgreSQL", "GitHub OAuth", "SVG/PNG Rendering", "npm CLI", "Playwright", "Privacy by Design"],
+          "stacks": [
+            "React",
+            "Vite",
+            "Node.js",
+            "PostgreSQL",
+            "GitHub OAuth",
+            "SVG/PNG Rendering",
+            "npm CLI",
+            "Playwright",
+            "Privacy by Design"
+          ],
           "bullets": [
             {
-              "segments": [{ "text": "사용자가 공개 범위를 통제하는 usage profile 제품 설계" }],
+              "segments": [
+                {
+                  "text": "사용자가 공개 범위를 통제하는 usage profile 제품 설계"
+                }
+              ],
               "children": [
-                { "segments": [{ "text": "GitHub OAuth로 프로필 소유권을 확인하고, 새 프로필은 비공개로 시작해 사용자가 명시적으로 공개한 카드만 외부에서 접근 가능하도록 구성" }] },
-                { "segments": [{ "text": "Codex/OpenAI 비밀번호·API key·access token·prompt·response·session file을 업로드하지 않고, 공개 카드에 필요한 집계 usage만 전송하는 credential boundary 설계" }] }
+                {
+                  "segments": [
+                    {
+                      "text": "GitHub OAuth로 프로필 소유권을 확인하고, 새 프로필은 비공개로 시작해 사용자가 명시적으로 공개한 카드만 외부에서 접근 가능하도록 구성"
+                    }
+                  ]
+                },
+                {
+                  "segments": [
+                    {
+                      "text": "Codex/OpenAI 비밀번호·API key·access token·prompt·response·session file을 업로드하지 않고, 공개 카드에 필요한 집계 usage만 전송하는 credential boundary 설계"
+                    }
+                  ]
+                }
               ]
             },
             {
-              "segments": [{ "text": "README와 소셜 공유에 맞는 안정적인 카드 배포 계약 구현" }],
+              "segments": [
+                {
+                  "text": "README와 소셜 공유에 맞는 안정적인 카드 배포 계약 구현"
+                }
+              ],
               "children": [
-                { "segments": [{ "text": "재제출이나 테마 변경 뒤에도 같은 queryless PNG URL이 최신 공개 카드를 가리키게 해 GitHub README의 Markdown을 반복 수정하지 않도록 구성" }] },
-                { "segments": [{ "text": "LinkedIn·X·Threads 등 소셜 플랫폼의 preview cache를 고려해 새 게시물에는 revision URL을 제공하고, 카드에는 light/dark와 한국어/영어 설정을 지원" }] }
+                {
+                  "segments": [
+                    {
+                      "text": "재제출이나 테마 변경 뒤에도 같은 queryless PNG URL이 최신 공개 카드를 가리키게 해 GitHub README의 Markdown을 반복 수정하지 않도록 구성"
+                    }
+                  ]
+                },
+                {
+                  "segments": [
+                    {
+                      "text": "LinkedIn·X·Threads 등 소셜 플랫폼의 preview cache를 고려해 새 게시물에는 revision URL을 제공하고, 카드에는 light/dark와 한국어/영어 설정을 지원"
+                    }
+                  ]
+                }
               ]
             },
             {
-              "segments": [{ "text": "CLI 제출부터 full-stack 카드 렌더링까지 운영 가능한 제품으로 연결" }],
+              "segments": [
+                {
+                  "text": "CLI 제출부터 full-stack 카드 렌더링까지 운영 가능한 제품으로 연결"
+                }
+              ],
               "children": [
-                { "segments": [{ "text": "npx codex-usage-profile@latest submit 명령으로 로컬 Codex usage를 읽고 browser approval을 거쳐 자신의 프로필에만 제출하는 flow 구현" }] },
-                { "segments": [{ "text": "React·Vite UI, Node.js runtime, PostgreSQL 저장소, SVG/PNG 렌더링과 Playwright E2E를 하나의 공개 서비스와 npm CLI release pipeline으로 운영" }] }
+                {
+                  "segments": [
+                    {
+                      "text": "npx codex-usage-profile@latest submit 명령으로 로컬 Codex usage를 읽고 browser approval을 거쳐 자신의 프로필에만 제출하는 flow 구현"
+                    }
+                  ]
+                },
+                {
+                  "segments": [
+                    {
+                      "text": "React·Vite UI, Node.js runtime, PostgreSQL 저장소, SVG/PNG 렌더링과 Playwright E2E를 하나의 공개 서비스와 npm CLI release pipeline으로 운영"
+                    }
+                  ]
+                }
               ]
             }
           ],
           "links": [
-            { "label": "Product", "href": "https://codex-usage-profile.meleeisdeveloping.chatgpt.site" },
-            { "label": "npm", "href": "https://www.npmjs.com/package/codex-usage-profile" }
+            {
+              "label": "Product",
+              "href": "https://codex-usage-profile.meleeisdeveloping.chatgpt.site"
+            },
+            {
+              "label": "npm",
+              "href": "https://www.npmjs.com/package/codex-usage-profile"
+            }
           ]
         },
         {
@@ -1306,46 +1752,127 @@
           "period": "2026.05.24 - now",
           "url": "https://github.com/postmelee/crop",
           "description": "Chrome Manifest V3 기반으로 DOM 요소 또는 사용자 지정 영역을 정밀 캡처하는 스크린샷 확장 프로그램입니다.",
-          "stacks": ["TypeScript", "Chrome MV3", "Vite", "Vitest", "DOM API", "Canvas"],
+          "stacks": [
+            "TypeScript",
+            "Chrome MV3",
+            "Vite",
+            "Vitest",
+            "DOM API",
+            "Canvas"
+          ],
           "bullets": [
             {
-              "segments": [{ "text": "Firefox 기본 스크린샷 경험을 Chrome 확장 프로그램으로 가져오려는 시도" }],
+              "segments": [
+                {
+                  "text": "Firefox 기본 스크린샷 경험을 Chrome 확장 프로그램으로 가져오려는 시도"
+                }
+              ],
               "children": [
                 {
                   "segments": [
-                    { "text": "Firefox Screenshots의 요소 선택 경험을 참고하고 " },
-                    { "text": "firefox-derived", "href": "https://github.com/postmelee/crop/tree/main/src/firefox-derived" },
-                    { "text": " 코드를 분리해 MPL-2.0 provenance를 명확히 관리" }
+                    {
+                      "text": "Firefox Screenshots의 요소 선택 경험을 참고하고 "
+                    },
+                    {
+                      "text": "firefox-derived",
+                      "href": "https://github.com/postmelee/crop/tree/main/src/firefox-derived"
+                    },
+                    {
+                      "text": " 코드를 분리해 MPL-2.0 provenance를 명확히 관리"
+                    }
                   ]
                 },
-                { "segments": [{ "text": "Chrome Manifest V3 제약 안에서 DOM hover highlight, element capture, custom region capture, copy/save flow를 재구현" }] }
+                {
+                  "segments": [
+                    {
+                      "text": "Chrome Manifest V3 제약 안에서 DOM hover highlight, element capture, custom region capture, copy/save flow를 재구현"
+                    }
+                  ]
+                }
               ]
             },
             {
-              "segments": [{ "text": "브라우저 보안 모델 때문에 생기는 캡처 한계를 제품 설계에 반영" }],
+              "segments": [
+                {
+                  "text": "브라우저 보안 모델 때문에 생기는 캡처 한계를 제품 설계에 반영"
+                }
+              ],
               "children": [
-                { "segments": [{ "text": "cross-origin iframe, closed Shadow DOM, chrome:// 같은 restricted page는 확장 프로그램 권한으로도 내부 DOM을 안정적으로 검사할 수 없음을 명시" }] },
-                { "segments": [{ "text": "full-page stitching 중 fixed/sticky 요소, 동적 페이지, canvas size limit/downscale 문제로 완벽한 native screenshot API와 동일한 결과를 보장하기 어렵다는 한계를 정리" }] }
+                {
+                  "segments": [
+                    {
+                      "text": "cross-origin iframe, closed Shadow DOM, chrome:// 같은 restricted page는 확장 프로그램 권한으로도 내부 DOM을 안정적으로 검사할 수 없음을 명시"
+                    }
+                  ]
+                },
+                {
+                  "segments": [
+                    {
+                      "text": "full-page stitching 중 fixed/sticky 요소, 동적 페이지, canvas size limit/downscale 문제로 완벽한 native screenshot API와 동일한 결과를 보장하기 어렵다는 한계를 정리"
+                    }
+                  ]
+                }
               ]
             },
             {
-              "segments": [{ "text": "페이지 위에 주입되는 캡처 오버레이와 선택 인터랙션 구현" }],
+              "segments": [
+                {
+                  "text": "페이지 위에 주입되는 캡처 오버레이와 선택 인터랙션 구현"
+                }
+              ],
               "children": [
-                { "segments": [{ "text": "content script와 Shadow DOM 기반 오버레이로 페이지 스타일과 격리된 캡처 UI 구성" }] },
-                { "segments": [{ "text": "마우스 이동에 따라 DOM 요소를 하이라이트하고, 요소 선택/사용자 지정 영역 드래그/리사이즈/이동 flow 구현" }] }
+                {
+                  "segments": [
+                    {
+                      "text": "content script와 Shadow DOM 기반 오버레이로 페이지 스타일과 격리된 캡처 UI 구성"
+                    }
+                  ]
+                },
+                {
+                  "segments": [
+                    {
+                      "text": "마우스 이동에 따라 DOM 요소를 하이라이트하고, 요소 선택/사용자 지정 영역 드래그/리사이즈/이동 flow 구현"
+                    }
+                  ]
+                }
               ]
             },
             {
-              "segments": [{ "text": "브라우저 캡처 API 기반 이미지 생성 flow 구현" }],
+              "segments": [
+                {
+                  "text": "브라우저 캡처 API 기반 이미지 생성 flow 구현"
+                }
+              ],
               "children": [
-                { "segments": [{ "text": "visible viewport, full-page, viewport 밖으로 확장된 선택 영역 캡처를 scroll stitching 방식으로 처리" }] },
-                { "segments": [{ "text": "Copy/Save 액션을 Clipboard API와 Downloads API에 연결해 결과 PNG를 클립보드 또는 파일로 제공" }] },
-                { "segments": [{ "text": "activeTab, scripting 중심의 Manifest V3 권한만 사용하고 broad host permission, 서버 업로드, telemetry 없이 로컬 브라우저 안에서 이미지를 처리" }] }
+                {
+                  "segments": [
+                    {
+                      "text": "visible viewport, full-page, viewport 밖으로 확장된 선택 영역 캡처를 scroll stitching 방식으로 처리"
+                    }
+                  ]
+                },
+                {
+                  "segments": [
+                    {
+                      "text": "Copy/Save 액션을 Clipboard API와 Downloads API에 연결해 결과 PNG를 클립보드 또는 파일로 제공"
+                    }
+                  ]
+                },
+                {
+                  "segments": [
+                    {
+                      "text": "activeTab, scripting 중심의 Manifest V3 권한만 사용하고 broad host permission, 서버 업로드, telemetry 없이 로컬 브라우저 안에서 이미지를 처리"
+                    }
+                  ]
+                }
               ]
             }
           ],
           "links": [
-            { "label": "Chrome Web Store", "href": "https://chromewebstore.google.com/detail/crop/pdmniipgbjdcpnhbkkppodechbehagki" }
+            {
+              "label": "Chrome Web Store",
+              "href": "https://chromewebstore.google.com/detail/crop/pdmniipgbjdcpnhbkkppodechbehagki"
+            }
           ]
         }
       ]
@@ -1504,32 +2031,92 @@
           "period": "2026.08",
           "url": "https://heartrace-postmelee.onrender.com/",
           "description": "스마트폰 카메라로 감지한 실제 심박 한 번을 웹 경기장의 한 걸음으로 변환하는 현장 참여형 실시간 게임입니다.",
-          "stacks": ["TypeScript", "React", "Vite", "Expo", "React Native", "VisionCamera", "Socket.IO", "Camera-based PPG"],
+          "stacks": [
+            "TypeScript",
+            "React",
+            "Vite",
+            "Expo",
+            "React Native",
+            "VisionCamera",
+            "Socket.IO",
+            "Camera-based PPG"
+          ],
           "bullets": [
             {
-              "segments": [{ "text": "카메라 기반 PPG 신호를 게임 입력으로 변환" }],
+              "segments": [
+                {
+                  "text": "카메라 기반 PPG 신호를 게임 입력으로 변환"
+                }
+              ],
               "children": [
-                { "segments": [{ "text": "Expo·React Native·VisionCamera에서 손끝의 미세한 색 변화를 분석해 심박, BPM과 신호 품질을 실시간 판정" }] },
-                { "segments": [{ "text": "원본 카메라 영상은 기기 밖으로 전송하거나 저장하지 않고, 승인된 박동과 경기 진행에 필요한 값만 서버에 전달하도록 개인정보 경계를 설계" }] }
+                {
+                  "segments": [
+                    {
+                      "text": "Expo·React Native·VisionCamera에서 손끝의 미세한 색 변화를 분석해 심박, BPM과 신호 품질을 실시간 판정"
+                    }
+                  ]
+                },
+                {
+                  "segments": [
+                    {
+                      "text": "원본 카메라 영상은 기기 밖으로 전송하거나 저장하지 않고, 승인된 박동과 경기 진행에 필요한 값만 서버에 전달하도록 개인정보 경계를 설계"
+                    }
+                  ]
+                }
               ]
             },
             {
-              "segments": [{ "text": "여러 참가자를 연결하는 실시간 경기 시스템 구현" }],
+              "segments": [
+                {
+                  "text": "여러 참가자를 연결하는 실시간 경기 시스템 구현"
+                }
+              ],
               "children": [
-                { "segments": [{ "text": "React·Vite 기반 웹 경기장에서 여러 참가자의 박동을 트랙 위 움직임으로 시각화하고, 방 코드·QR 입장·카운트다운·관전·운영자 제어 flow를 구성" }] },
-                { "segments": [{ "text": "Socket.IO와 서버 권위형 규칙으로 중복·역순·저품질 박동을 걸러내고 재접속, 개인전과 팀 이어달리기·바톤 전환 상태를 일관되게 관리" }] }
+                {
+                  "segments": [
+                    {
+                      "text": "React·Vite 기반 웹 경기장에서 여러 참가자의 박동을 트랙 위 움직임으로 시각화하고, 방 코드·QR 입장·카운트다운·관전·운영자 제어 flow를 구성"
+                    }
+                  ]
+                },
+                {
+                  "segments": [
+                    {
+                      "text": "Socket.IO와 서버 권위형 규칙으로 중복·역순·저품질 박동을 걸러내고 재접속, 개인전과 팀 이어달리기·바톤 전환 상태를 일관되게 관리"
+                    }
+                  ]
+                }
               ]
             },
             {
-              "segments": [{ "text": "현장 기획의 은유를 센서·서버·인터페이스로 일관되게 번역" }],
+              "segments": [
+                {
+                  "text": "현장 기획의 은유를 센서·서버·인터페이스로 일관되게 번역"
+                }
+              ],
               "children": [
-                { "segments": [{ "text": "《ㅊㅊㅊ 운동회》의 0km 달리기 세션에서 ‘승인된 실제 박동 한 번 = 한 걸음’이라는 규칙을 중심으로 게임 기획, 웹·앱과 실시간 운영 시스템을 개발" }] },
-                { "segments": [{ "text": "참가자의 심박 차이를 평준화하지 않고 각자의 몸과 감정 변화가 경험의 입력이 되도록 설계해, 경쟁보다 자기 감각과 공동 참여를 강조" }] }
+                {
+                  "segments": [
+                    {
+                      "text": "《ㅊㅊㅊ 운동회》의 0km 달리기 세션에서 ‘승인된 실제 박동 한 번 = 한 걸음’이라는 규칙을 중심으로 게임 기획, 웹·앱과 실시간 운영 시스템을 개발"
+                    }
+                  ]
+                },
+                {
+                  "segments": [
+                    {
+                      "text": "참가자의 심박 차이를 평준화하지 않고 각자의 몸과 감정 변화가 경험의 입력이 되도록 설계해, 경쟁보다 자기 감각과 공동 참여를 강조"
+                    }
+                  ]
+                }
               ]
             }
           ],
           "links": [
-            { "label": "LinkedIn Story", "href": "https://lnkd.in/p/gxtTT6pi" }
+            {
+              "label": "LinkedIn Story",
+              "href": "https://lnkd.in/p/gxtTT6pi"
+            }
           ]
         },
         {
@@ -1540,35 +2127,87 @@
           "period": "2026.06.18 - now",
           "url": "https://postmelee.github.io/liquid-portfolio/",
           "description": "macOS desktop과 App Store에서 영감을 받은 liquid-glass 스타일의 인터랙티브 포트폴리오 웹앱입니다.",
-          "stacks": ["React", "TypeScript", "Vite", "Liquid DOM"],
+          "stacks": [
+            "React",
+            "TypeScript",
+            "Vite",
+            "Liquid DOM"
+          ],
           "bullets": [
             {
-              "segments": [{ "text": "Liquid DOM 기반으로 포트폴리오를 데스크톱형 glass UI 경험으로 재구성" }],
+              "segments": [
+                {
+                  "text": "Liquid DOM 기반으로 포트폴리오를 데스크톱형 glass UI 경험으로 재구성"
+                }
+              ],
               "children": [
-                { "segments": [{ "text": "macOS 스타일 system bar, dock, notification, social control을 조합해 프로젝트 탐색을 앱처럼 느끼도록 설계" }] },
-                { "segments": [{ "text": "App Store 스타일 project detail window와 media carousel을 구성해 이미지와 비디오 preview를 함께 보여주는 쇼케이스 flow 구현" }] }
+                {
+                  "segments": [
+                    {
+                      "text": "macOS 스타일 system bar, dock, notification, social control을 조합해 프로젝트 탐색을 앱처럼 느끼도록 설계"
+                    }
+                  ]
+                },
+                {
+                  "segments": [
+                    {
+                      "text": "App Store 스타일 project detail window와 media carousel을 구성해 이미지와 비디오 preview를 함께 보여주는 쇼케이스 flow 구현"
+                    }
+                  ]
+                }
               ]
             },
             {
               "segments": [
-                { "text": "WebGPU와 Chrome 실험 기능인 " },
-                { "text": "HTML-in-Canvas", "href": "https://wicg.github.io/html-in-canvas/" },
-                { "text": "를 활용해 Liquid DOM 기반 glass rendering 경로 구성" }
+                {
+                  "text": "WebGPU와 Chrome 실험 기능인 "
+                },
+                {
+                  "text": "HTML-in-Canvas",
+                  "href": "https://wicg.github.io/html-in-canvas/"
+                },
+                {
+                  "text": "를 활용해 Liquid DOM 기반 glass rendering 경로 구성"
+                }
               ],
               "children": [
-                { "segments": [{ "text": "Liquid DOM의 DOM-backed Html content를 WebGPU texture로 복사하는 렌더링 흐름을 사용하고, 지원 환경이 아닐 때 compatibility mode로 portfolio content와 navigation을 유지" }] },
-                { "segments": [
-                  { "text": "@liquid-dom/react", "href": "https://github.com/AndrewPrifer/liquid-dom/tree/master/packages/react" },
-                  { "text": "와 " },
-                  { "text": "@use-gesture/react", "href": "https://github.com/pmndrs/use-gesture/tree/main/packages/react" },
-                  { "text": "를 사용해 glass surface, hover, gesture 기반 인터랙션을 구성" }
-                ] }
+                {
+                  "segments": [
+                    {
+                      "text": "Liquid DOM의 DOM-backed Html content를 WebGPU texture로 복사하는 렌더링 흐름을 사용하고, 지원 환경이 아닐 때 compatibility mode로 portfolio content와 navigation을 유지"
+                    }
+                  ]
+                },
+                {
+                  "segments": [
+                    {
+                      "text": "@liquid-dom/react",
+                      "href": "https://github.com/AndrewPrifer/liquid-dom/tree/master/packages/react"
+                    },
+                    {
+                      "text": "와 "
+                    },
+                    {
+                      "text": "@use-gesture/react",
+                      "href": "https://github.com/pmndrs/use-gesture/tree/main/packages/react"
+                    },
+                    {
+                      "text": "를 사용해 glass surface, hover, gesture 기반 인터랙션을 구성"
+                    }
+                  ]
+                }
               ]
             }
           ],
           "links": [
-            { "label": "GitHub", "href": "https://github.com/postmelee/liquid-portfolio" },
-            { "label": "Liquid DOM 요구사항", "href": "https://github.com/AndrewPrifer/liquid-dom#browser-and-runtime-requirements" }
+            {
+              "label": "GitHub",
+              "href": "https://github.com/postmelee/liquid-portfolio"
+            },
+            {
+              "label": "Liquid DOM 요구사항",
+              "href": "https://github.com/AndrewPrifer/liquid-dom#browser-and-runtime-requirements"
+            }
           ]
         },
         {
@@ -1578,38 +2217,107 @@
           "status": "maintaining",
           "period": "2026.03.16 - now",
           "description": "공식 강남대학교 도서관 Android 앱을 분석·디컴파일해 핵심 UX와 데이터 흐름을 Expo 기반 모바일 앱으로 재구축 중인 프로젝트입니다.",
-          "stacks": ["Expo", "React Native", "TypeScript", "Expo Router", "React Query", "Axios", "Cheerio", "SecureStore"],
+          "stacks": [
+            "Expo",
+            "React Native",
+            "TypeScript",
+            "Expo Router",
+            "React Query",
+            "Axios",
+            "Cheerio",
+            "SecureStore"
+          ],
           "bullets": [
             {
-              "segments": [{ "text": "공식 Android 앱 디컴파일 기반으로 폐쇄적인 도서관 앱 flow를 재구성" }],
+              "segments": [
+                {
+                  "text": "공식 Android 앱 디컴파일 기반으로 폐쇄적인 도서관 앱 flow를 재구성"
+                }
+              ],
               "children": [
-                { "segments": [{ "text": "공식 학교 도서관 앱을 디컴파일해 로그인, 대출 정보, 상세 화면 등 사용자 flow와 네트워크 연동 방식을 역추적" }] },
-                { "segments": [{ "text": "분석한 화면 구조와 API 응답 형태를 기준으로 Expo Router 기반 탭 구조, 로그인 화면, 대출 상세 화면을 재구성" }] }
+                {
+                  "segments": [
+                    {
+                      "text": "공식 학교 도서관 앱을 디컴파일해 로그인, 대출 정보, 상세 화면 등 사용자 flow와 네트워크 연동 방식을 역추적"
+                    }
+                  ]
+                },
+                {
+                  "segments": [
+                    {
+                      "text": "분석한 화면 구조와 API 응답 형태를 기준으로 Expo Router 기반 탭 구조, 로그인 화면, 대출 상세 화면을 재구성"
+                    }
+                  ]
+                }
               ]
             },
             {
-              "segments": [{ "text": "HTML/비정형 응답을 모바일 앱 상태로 바꾸는 데이터 계층 구성" }],
+              "segments": [
+                {
+                  "text": "HTML/비정형 응답을 모바일 앱 상태로 바꾸는 데이터 계층 구성"
+                }
+              ],
               "children": [
-                { "segments": [{ "text": "서버 응답이 HTML에 가까운 경우 Cheerio 기반 파싱 계층을 두어 React Native 화면에서 다루기 쉬운 데이터 형태로 변환" }] },
-                { "segments": [{ "text": "React Query와 Axios로 도서관 데이터 요청/캐싱/상태 갱신 흐름을 구성하고, SecureStore로 민감한 세션 정보를 관리" }] }
+                {
+                  "segments": [
+                    {
+                      "text": "서버 응답이 HTML에 가까운 경우 Cheerio 기반 파싱 계층을 두어 React Native 화면에서 다루기 쉬운 데이터 형태로 변환"
+                    }
+                  ]
+                },
+                {
+                  "segments": [
+                    {
+                      "text": "React Query와 Axios로 도서관 데이터 요청/캐싱/상태 갱신 흐름을 구성하고, SecureStore로 민감한 세션 정보를 관리"
+                    }
+                  ]
+                }
               ]
             },
             {
-              "segments": [{ "text": "Expo 기반 네이티브 기능과 앱 구조 실험" }],
+              "segments": [
+                {
+                  "text": "Expo 기반 네이티브 기능과 앱 구조 실험"
+                }
+              ],
               "children": [
-                { "segments": [{ "text": "Expo Router, app.json/eas 설정, native module 디렉터리, patch-package를 함께 운영하며 디컴파일 분석 결과를 실제 앱 구조로 옮기는 과정을 유지보수" }] }
+                {
+                  "segments": [
+                    {
+                      "text": "Expo Router, app.json/eas 설정, native module 디렉터리, patch-package를 함께 운영하며 디컴파일 분석 결과를 실제 앱 구조로 옮기는 과정을 유지보수"
+                    }
+                  ]
+                }
               ]
             }
           ],
           "links": [
-            { "label": "강남대학교 2026-1학기 컴퓨터공학부 학술제 최우수상", "href": "https://sae.kangnam.ac.kr/menu/board/info/e38fb5074d558dd5c570c62c9f36fdce.do?scrtWrtiYn=false&encMenuSeq=48dc6102478453cce8f11c85f0b65427&encMenuBoardSeq=fd8377a25894712a5f67b2c2c641d190" },
-            { "label": "발표자료(ppt)", "href": "https://drive.google.com/file/d/1z0bTvOHb60WvC7uWWzvNGVFeYg-2P4OF/view?usp=sharing" },
-            { "label": "발표자료(pptx)", "href": "https://drive.google.com/file/d/1iBG6Jp-WzRagScLLcpjCrtKvhEtJ5mSd/view" },
-            { "label": "작품보고서(docx)", "href": "https://docs.google.com/document/d/1ngldWT3O5-dTSYh5pDkwM5MOJ4kjkcS8/edit?usp=sharing&ouid=112350065540225109373&rtpof=true&sd=true" },
-            { "label": "시연영상", "href": "https://drive.google.com/file/d/1DkCBhzSbrIftEzOoq-d_8RH60zzHxuKh/view" }
+            {
+              "label": "강남대학교 2026-1학기 컴퓨터공학부 학술제 최우수상",
+              "href": "https://sae.kangnam.ac.kr/menu/board/info/e38fb5074d558dd5c570c62c9f36fdce.do?scrtWrtiYn=false&encMenuSeq=48dc6102478453cce8f11c85f0b65427&encMenuBoardSeq=fd8377a25894712a5f67b2c2c641d190"
+            },
+            {
+              "label": "발표자료(ppt)",
+              "href": "https://drive.google.com/file/d/1z0bTvOHb60WvC7uWWzvNGVFeYg-2P4OF/view?usp=sharing"
+            },
+            {
+              "label": "발표자료(pptx)",
+              "href": "https://drive.google.com/file/d/1iBG6Jp-WzRagScLLcpjCrtKvhEtJ5mSd/view"
+            },
+            {
+              "label": "작품보고서(docx)",
+              "href": "https://docs.google.com/document/d/1ngldWT3O5-dTSYh5pDkwM5MOJ4kjkcS8/edit?usp=sharing&ouid=112350065540225109373&rtpof=true&sd=true"
+            },
+            {
+              "label": "시연영상",
+              "href": "https://drive.google.com/file/d/1DkCBhzSbrIftEzOoq-d_8RH60zzHxuKh/view"
+            }
           ],
           "awards": [
-            { "label": "2026-1학기 컴퓨터공학부 학술제 최우수상", "href": "https://melee.notion.site/2026-1-3a650c6ce95645f39e43c3fb3c928f96?source=copy_link" }
+            {
+              "label": "2026-1학기 컴퓨터공학부 학술제 최우수상",
+              "href": "https://melee.notion.site/2026-1-3a650c6ce95645f39e43c3fb3c928f96?source=copy_link"
+            }
           ]
         },
         {
@@ -1619,20 +2327,62 @@
           "period": "2025.10.09",
           "url": "https://github.com/postmelee/MuleReels",
           "description": "Mule 악기장터 매물을 Reels 형식으로 탐색할 수 있게 만든 Expo 기반 모바일 앱입니다.",
-          "stacks": ["Expo", "React Native", "TypeScript", "Expo Router", "Reanimated", "Gesture Handler", "Cheerio", "Expo Clipboard", "Expo Haptics"],
+          "stacks": [
+            "Expo",
+            "React Native",
+            "TypeScript",
+            "Expo Router",
+            "Reanimated",
+            "Gesture Handler",
+            "Cheerio",
+            "Expo Clipboard",
+            "Expo Haptics"
+          ],
           "bullets": [
             {
-              "segments": [{ "text": "중고 악기장터의 목록형 탐색을 Reels형 세로 피드 UX로 재해석" }],
+              "segments": [
+                {
+                  "text": "중고 악기장터의 목록형 탐색을 Reels형 세로 피드 UX로 재해석"
+                }
+              ],
               "children": [
-                { "segments": [{ "text": "Mule 악기장터 매물 정보를 모바일 카드/피드 UI로 보여주고, 짧은 탐색에 맞는 swipe 기반 소비 경험으로 변환" }] },
-                { "segments": [{ "text": "Reanimated와 Gesture Handler 기반으로 세로 피드 전환, 이미지 중심 카드, 빠른 탐색 flow를 구성" }] }
+                {
+                  "segments": [
+                    {
+                      "text": "Mule 악기장터 매물 정보를 모바일 카드/피드 UI로 보여주고, 짧은 탐색에 맞는 swipe 기반 소비 경험으로 변환"
+                    }
+                  ]
+                },
+                {
+                  "segments": [
+                    {
+                      "text": "Reanimated와 Gesture Handler 기반으로 세로 피드 전환, 이미지 중심 카드, 빠른 탐색 flow를 구성"
+                    }
+                  ]
+                }
               ]
             },
             {
-              "segments": [{ "text": "외부 웹 데이터 파싱과 모바일 앱 flow 연결" }],
+              "segments": [
+                {
+                  "text": "외부 웹 데이터 파싱과 모바일 앱 flow 연결"
+                }
+              ],
               "children": [
-                { "segments": [{ "text": "Cheerio 기반 목록·상세 HTML 파싱으로 매물 이미지와 본문을 추출하고, React Native Image와 Reanimated 기반 피드에 연결" }] },
-                { "segments": [{ "text": "목록 파싱·페이지 추가는 ReelComponent, 상세 파싱·표시는 FeedRow로 나누고, 원문 열기·링크 복사·햅틱 피드백을 연결" }] }
+                {
+                  "segments": [
+                    {
+                      "text": "Cheerio 기반 목록·상세 HTML 파싱으로 매물 이미지와 본문을 추출하고, React Native Image와 Reanimated 기반 피드에 연결"
+                    }
+                  ]
+                },
+                {
+                  "segments": [
+                    {
+                      "text": "목록 파싱·페이지 추가는 ReelComponent, 상세 파싱·표시는 FeedRow로 나누고, 원문 열기·링크 복사·햅틱 피드백을 연결"
+                    }
+                  ]
+                }
               ]
             }
           ]
@@ -1644,24 +2394,62 @@
           "period": "2025.10.02",
           "url": "https://github.com/postmelee/swanwoo_pedal",
           "description": "직접 제작한 기타 이펙터 페달 3D Model 기반 Next.js 브랜드/블로그 웹사이트입니다.",
-          "stacks": ["Next.js", "React", "TypeScript", "Three.js", "React Three Fiber", "Drei", "React Spring", "Tailwind CSS"],
+          "stacks": [
+            "Next.js",
+            "React",
+            "TypeScript",
+            "Three.js",
+            "React Three Fiber",
+            "Drei",
+            "React Spring",
+            "Tailwind CSS"
+          ],
           "bullets": [
             {
-              "segments": [{ "text": "직접 제작한 기타 페달을 제품 중심 3D 웹 경험으로 표현" }],
+              "segments": [
+                {
+                  "text": "직접 제작한 기타 페달을 제품 중심 3D 웹 경험으로 표현"
+                }
+              ],
               "children": [
-                { "segments": [{ "text": "Three.js, React Three Fiber, Drei, React Spring을 활용해 제품 분위기를 전달하는 3D/모션 요소 구현" }] },
-                { "segments": [{ "text": "브랜드 소개와 블로그 콘텐츠가 3D 장면을 방해하지 않도록 Next.js App Router 기반 페이지 구조와 Tailwind CSS 레이아웃을 구성" }] }
+                {
+                  "segments": [
+                    {
+                      "text": "Three.js, React Three Fiber, Drei, React Spring을 활용해 제품 분위기를 전달하는 3D/모션 요소 구현"
+                    }
+                  ]
+                },
+                {
+                  "segments": [
+                    {
+                      "text": "브랜드 소개와 블로그 콘텐츠가 3D 장면을 방해하지 않도록 Next.js App Router 기반 페이지 구조와 Tailwind CSS 레이아웃을 구성"
+                    }
+                  ]
+                }
               ]
             },
             {
-              "segments": [{ "text": "정적 배포와 유지보수에 적합한 프론트엔드 구조 구성" }],
+              "segments": [
+                {
+                  "text": "정적 배포와 유지보수에 적합한 프론트엔드 구조 구성"
+                }
+              ],
               "children": [
-                { "segments": [{ "text": "Next.js 15와 React 19 기반으로 콘텐츠 중심 사이트를 구성하고 Vercel 배포 흐름에 맞춘 프로젝트 구조 정리" }] }
+                {
+                  "segments": [
+                    {
+                      "text": "Next.js 15와 React 19 기반으로 콘텐츠 중심 사이트를 구성하고 Vercel 배포 흐름에 맞춘 프로젝트 구조 정리"
+                    }
+                  ]
+                }
               ]
             }
           ],
           "links": [
-            { "label": "Website", "href": "https://swanwoopedals.vercel.app" }
+            {
+              "label": "Website",
+              "href": "https://swanwoopedals.vercel.app"
+            }
           ]
         }
       ]
@@ -1678,47 +2466,159 @@
           "period": "2025.01.10 - 2025.01.11",
           "url": "https://github.com/KangnengThonOilAndStone/NotiFYI_iOS",
           "description": "강남대학교 홈페이지 공지사항을 AI로 요약하고, 학과·학년·관심 키워드 기반 개인 맞춤 추천과 챗봇 검색을 제공하는 iOS 공지 앱입니다.",
-          "stacks": ["Swift", "UIKit", "WKWebView", "SnapKit", "Then", "Tabman", "Pageboy", "FastAPI", "LangChain", "FAISS", "RAG Chat API", "Expo", "React Native", "TypeScript", "Expo Router", "React Native Web", "Netlify"],
-          "highlightedStacks": ["Expo", "React Native", "TypeScript", "Expo Router", "React Native Web"],
+          "stacks": [
+            "Swift",
+            "UIKit",
+            "WKWebView",
+            "SnapKit",
+            "Then",
+            "Tabman",
+            "Pageboy",
+            "FastAPI",
+            "LangChain",
+            "FAISS",
+            "RAG Chat API",
+            "Expo",
+            "React Native",
+            "TypeScript",
+            "Expo Router",
+            "React Native Web",
+            "Netlify"
+          ],
+          "highlightedStacks": [
+            "Expo",
+            "React Native",
+            "TypeScript",
+            "Expo Router",
+            "React Native Web"
+          ],
           "bullets": [
             {
-              "segments": [{ "text": "시간 제약 속 팀 병목을 React Native 기반 Frontend 구현으로 해결" }],
+              "segments": [
+                {
+                  "text": "시간 제약 속 팀 병목을 React Native 기반 Frontend 구현으로 해결"
+                }
+              ],
               "children": [
-                { "segments": [{ "text": "초기에는 Backend를 담당했지만, iOS Frontend 담당자가 1명인 상황에서 제한된 시간 안에 모든 핵심 화면과 인터랙션을 네이티브로 구현하기 어렵다는 한계를 발견" }] },
-                { "segments": [{ "text": "Expo로 빠르게 구현해 WebView로 탑재하는 방식이 제출 일정 안에 가장 현실적이라고 판단해, iOS 개발자에게 OnBoardingViewController와 ChattingViewController에서 Expo Web 화면을 WKWebView로 로드하는 구조를 제안하고 해당 화면 구현을 진행" }] },
-                { "segments": [{ "text": "그 결과 Swift 네이티브 구현 범위를 공지 목록과 맞춤 공지 화면에 집중시키고, React Native/Expo WebView 영역으로 사용자 조건 입력과 챗봇 검색 경험을 빠르게 보강해 제출 가능한 완성도를 확보" }] }
+                {
+                  "segments": [
+                    {
+                      "text": "초기에는 Backend를 담당했지만, iOS Frontend 담당자가 1명인 상황에서 제한된 시간 안에 모든 핵심 화면과 인터랙션을 네이티브로 구현하기 어렵다는 한계를 발견"
+                    }
+                  ]
+                },
+                {
+                  "segments": [
+                    {
+                      "text": "Expo로 빠르게 구현해 WebView로 탑재하는 방식이 제출 일정 안에 가장 현실적이라고 판단해, iOS 개발자에게 OnBoardingViewController와 ChattingViewController에서 Expo Web 화면을 WKWebView로 로드하는 구조를 제안하고 해당 화면 구현을 진행"
+                    }
+                  ]
+                },
+                {
+                  "segments": [
+                    {
+                      "text": "그 결과 Swift 네이티브 구현 범위를 공지 목록과 맞춤 공지 화면에 집중시키고, React Native/Expo WebView 영역으로 사용자 조건 입력과 챗봇 검색 경험을 빠르게 보강해 제출 가능한 완성도를 확보"
+                    }
+                  ]
+                }
               ]
             },
             {
-              "segments": [{ "text": "키워드 선택 퍼널 전체 구현" }],
+              "segments": [
+                {
+                  "text": "키워드 선택 퍼널 전체 구현"
+                }
+              ],
               "children": [
-                { "segments": [{ "text": "대학, 학과, 학년 선택 화면을 단일 선택 카드 UI로 구성하고 선택값이 없으면 다음 단계로 이동하지 못하도록 CTA disabled 상태를 처리" }] },
-                { "segments": [{ "text": "관심사 선택 화면에서 행사, 대회, 취업, 동아리, 장학, 특강 중 최대 3개 선택 제한, 선택/해제 토글, 선택 개수 표시, 초과 선택 방지 로직을 구현" }] },
-                { "segments": [{ "text": "SafeAreaView, TouchableOpacity, react-native-shadow-2, Pretendard font를 사용해 해커톤 시연에 필요한 카드형 모바일 UI를 일관된 스타일로 구성" }] }
+                {
+                  "segments": [
+                    {
+                      "text": "대학, 학과, 학년 선택 화면을 단일 선택 카드 UI로 구성하고 선택값이 없으면 다음 단계로 이동하지 못하도록 CTA disabled 상태를 처리"
+                    }
+                  ]
+                },
+                {
+                  "segments": [
+                    {
+                      "text": "관심사 선택 화면에서 행사, 대회, 취업, 동아리, 장학, 특강 중 최대 3개 선택 제한, 선택/해제 토글, 선택 개수 표시, 초과 선택 방지 로직을 구현"
+                    }
+                  ]
+                },
+                {
+                  "segments": [
+                    {
+                      "text": "SafeAreaView, TouchableOpacity, react-native-shadow-2, Pretendard font를 사용해 해커톤 시연에 필요한 카드형 모바일 UI를 일관된 스타일로 구성"
+                    }
+                  ]
+                }
               ]
             },
             {
-              "segments": [{ "text": "AI와 채팅을 통한 공지 검색 Frontend 구현" }],
+              "segments": [
+                {
+                  "text": "AI와 채팅을 통한 공지 검색 Frontend 구현"
+                }
+              ],
               "children": [
-                { "segments": [{ "text": "사용자 입력을 즉시 내 메시지로 추가하고, 응답 대기 중에는 '. . .' placeholder를 보여준 뒤 Backend 응답으로 교체하는 채팅 상태 흐름 구현" }] },
-                { "segments": [{ "text": "FastAPI 서버의 /chat API에 user_input을 POST로 전달하고, JSON 응답의 response 값을 AI 말풍선으로 렌더링하는 검색 경험 구성" }] },
-                { "segments": [{ "text": "LayoutAnimation, ScrollView, KeyboardAvoidingView, TextInput을 조합해 입력, 전송, 로딩, 실패 메시지까지 포함한 모바일 채팅 UI를 구현" }] }
+                {
+                  "segments": [
+                    {
+                      "text": "사용자 입력을 즉시 내 메시지로 추가하고, 응답 대기 중에는 '. . .' placeholder를 보여준 뒤 Backend 응답으로 교체하는 채팅 상태 흐름 구현"
+                    }
+                  ]
+                },
+                {
+                  "segments": [
+                    {
+                      "text": "FastAPI 서버의 /chat API에 user_input을 POST로 전달하고, JSON 응답의 response 값을 AI 말풍선으로 렌더링하는 검색 경험 구성"
+                    }
+                  ]
+                },
+                {
+                  "segments": [
+                    {
+                      "text": "LayoutAnimation, ScrollView, KeyboardAvoidingView, TextInput을 조합해 입력, 전송, 로딩, 실패 메시지까지 포함한 모바일 채팅 UI를 구현"
+                    }
+                  ]
+                }
               ]
             },
             {
-              "segments": [{ "text": "WebView 환경에 맞춘 Expo 화면 라우팅 및 모바일 UX 구성" }],
+              "segments": [
+                {
+                  "text": "WebView 환경에 맞춘 Expo 화면 라우팅 및 모바일 UX 구성"
+                }
+              ],
               "children": [
-                { "segments": [{ "text": "iOS에서 온보딩 URL과 /chat URL을 각각 WKWebView로 직접 로드할 수 있도록 Expo Router 기반 화면을 독립 라우트로 구성" }] }
+                {
+                  "segments": [
+                    {
+                      "text": "iOS에서 온보딩 URL과 /chat URL을 각각 WKWebView로 직접 로드할 수 있도록 Expo Router 기반 화면을 독립 라우트로 구성"
+                    }
+                  ]
+                }
               ]
             }
           ],
           "links": [
-            { "label": "강냉톤 행사 안내", "href": "https://gdg.community.dev/events/details/google-gdg-on-campus-kangnam-university-yongin-south-korea-presents-2025-kangnam-univ-hackathon-gangnaengton/" },
-            { "label": "프로젝트 GitHub", "href": "https://github.com/KangnengThonOilAndStone" },
-            { "label": "구현 코드", "href": "https://github.com/KangnengThonOilAndStone/NotiFYI_Web" }
+            {
+              "label": "강냉톤 행사 안내",
+              "href": "https://gdg.community.dev/events/details/google-gdg-on-campus-kangnam-university-yongin-south-korea-presents-2025-kangnam-univ-hackathon-gangnaengton/"
+            },
+            {
+              "label": "프로젝트 GitHub",
+              "href": "https://github.com/KangnengThonOilAndStone"
+            },
+            {
+              "label": "구현 코드",
+              "href": "https://github.com/KangnengThonOilAndStone/NotiFYI_Web"
+            }
           ],
           "awards": [
-            { "label": "제1회 강냉톤 우수상", "href": "https://melee.notion.site/1-3829a1d61567801d88cee4da8e5fb1db" }
+            {
+              "label": "제1회 강냉톤 우수상",
+              "href": "https://melee.notion.site/1-3829a1d61567801d88cee4da8e5fb1db"
+            }
           ]
         }
       ]
