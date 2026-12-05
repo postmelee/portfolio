@@ -1,0 +1,20 @@
+{
+  "rhwp": {"role":"Collaborator","technologies":["TypeScript","Canvas 2D","WebAssembly"],"ko":"웹 편집기의 스크롤 성능과 렌더링 검증 개선","en":"Improved scrolling performance and rendering checks in the web editor."},
+  "chika-chika": {"role":"Frontend Developer (Early Team)","technologies":["React Native","TypeScript","Swift"],"ko":"치과 탐색·후기 iOS 앱 출시 참여","en":"Helped launch an iOS app for finding dentists and reading reviews."},
+  "turtle-school": {"role":"Frontend Developer","technologies":["Next.js","Highcharts","Chart.js"],"ko":"입시 지원 흐름과 성적 시각화 구현","en":"Built the admissions workflow and visualized student performance."},
+  "rhwp-slack": {"role":"Maintainer","technologies":["TypeScript","Slack API","WebAssembly"],"ko":"Slack 문서 미리보기·웹 편집·스레드 저장 흐름 연결","en":"Connected Slack document previews, web editing, and saving to threads."},
+  "alhangeul-tauri": {"role":"Maintainer","technologies":["Tauri","Rust","TypeScript"],"ko":"Windows·Linux의 HWP/HWPX 편집과 파일 썸네일 통합","en":"Integrated HWP/HWPX editing and file thumbnails on Windows and Linux."},
+  "firefox": {"role":"Bug reporter / Investigation","technologies":["Firefox","HTTP/3","HTTP/2"],"ko":"Slack 로그인 실패의 프로토콜 전환 문제 조사·재현·제보","en":"Investigated and reported a protocol-fallback issue in Slack sign-in."},
+  "codex-usage-profile": {"role":"Maintainer","technologies":["React","Node.js","PostgreSQL","SVG/PNG"],"ko":"공개 범위를 제어하는 사용량 프로필과 README 카드 구현","en":"Built usage profiles and README cards with user-controlled visibility."},
+  "hyper-waterfall": {"role":"Maintainer","technologies":["JavaScript","Node.js","GitHub Issues"],"ko":"AI 협업을 계획·검증·승인 기록으로 남기는 워크플로 구성","en":"Structured AI collaboration around plans, checks, and approval records."},
+  "alhangeul-macos": {"role":"Maintainer","technologies":["SwiftUI","WKWebView","Rust FFI","Spotlight"],"ko":"macOS 문서 편집·미리보기·Spotlight 검색 통합","en":"Integrated document editing, previews, and Spotlight search on macOS."},
+  "crop": {"role":"Maintainer","technologies":["TypeScript","Chrome MV3","DOM API","Canvas"],"ko":"DOM 요소·영역 선택부터 캡처·복사·저장까지 구현","en":"Built DOM-element and region selection with screenshot copy/save flows."},
+  "pear": {"role":"Maintainer","technologies":["Swift","Wine","DXMT"],"ko":"Apple Silicon의 Windows Steam 설치·실행·복구 흐름 구성","en":"Built Windows Steam setup, launch, and recovery flows for Apple Silicon."},
+  "drum-vrm": {"role":"Maintainer","technologies":["Rust","WebAssembly","Three.js","TypeScript"],"ko":"드럼 MIDI를 편집 가능한 브라우저 3D 연주로 변환","en":"Turned drum MIDI into editable 3D performances in the browser."},
+  "heartrace": {"role":"Game Design / Web·App Developer","technologies":["React Native","VisionCamera","Socket.IO"],"ko":"카메라로 감지한 심박을 실시간 웹 경기의 움직임으로 연결","en":"Connected camera-detected heartbeats to movement in a live web race."},
+  "liquid-portfolio": {"role":"Personal Project","technologies":["React","TypeScript","Vite","Liquid DOM"],"ko":"프로젝트 탐색을 데스크톱형 글래스 UI로 재구성","en":"Reimagined project browsing as a desktop-like glass interface."},
+  "knu-lib": {"role":"Personal Project","technologies":["Expo","React Native","React Query","Cheerio"],"ko":"도서관 앱 분석을 바탕으로 로그인·대출 정보 화면 재구축","en":"Rebuilt login and loan views from analysis of the university library app."},
+  "mule-reels": {"role":"Personal Project","technologies":["Expo","Reanimated","Gesture Handler","Cheerio"],"ko":"악기장터 매물을 세로형 모바일 피드로 탐색하도록 구현","en":"Built a vertical mobile feed for browsing musical-instrument listings."},
+  "swanwoo-pedal": {"role":"Personal Project","technologies":["Next.js","Three.js","React Three Fiber","React Spring"],"ko":"직접 제작한 기타 페달을 3D 브랜드 웹사이트로 표현","en":"Presented a self-built guitar pedal in a 3D brand website."},
+  "notifyi": {"role":"Backend / React Native Frontend","technologies":["React Native","Expo Router","TypeScript","FastAPI"],"ko":"iOS WebView용 관심사 선택과 공지 검색 채팅 화면 구현","en":"Built preference selection and notice-search chat for iOS WebViews."}
+}

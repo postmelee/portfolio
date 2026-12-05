@@ -5,3 +5,8 @@ dist
 *.tsbuildinfo
 vite.config.js
 vite.config.d.ts
+public/social/
+public/og-image-rendered.svg
+public/og-image-en-rendered.svg
+public/og-image-en.png
+.preview/

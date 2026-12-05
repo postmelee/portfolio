@@ -1,4 +1,6 @@
+import { t } from '../i18n'
 import { memo } from 'react'
+import { LanguageSwitcher } from './LanguageSwitcher'
 import {
   Mail,
   NotebookPen,
@@ -43,17 +45,18 @@ export const HeaderContent = memo(function HeaderContent({
 }: HeaderContentProps) {
   return (
     <div className="header-content">
-      <a className="brand-link" href="#top" aria-label="상단으로 이동">
+      <a className="brand-link" href="#top" aria-label={t("상단으로 이동")}>
         <span className="header-avatar" aria-hidden="true">
           <img src={profileImage} alt="" />
         </span>
-        <strong>이태규</strong>
+        <strong>{t("이태규")}</strong>
         <span className="brand-role">Frontend Developer</span>
       </a>
+      <LanguageSwitcher />
       <nav
         aria-hidden={!showActions}
         className={`header-actions ${showActions ? 'header-actions-visible' : ''}`}
-        aria-label="외부 링크"
+        aria-label={t("외부 링크")}
       >
         {headerActions.map((action) => {
           const isExternal = !action.href.startsWith('mailto:')

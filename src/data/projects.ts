@@ -1,4 +1,5 @@
-import projectsData from './projects.json'
+import { projectContent } from './project-content.mjs'
+import { language } from '../i18n'
 import type { TimelineEntry } from './portfolio'
 
 export type ProjectSectionData = {
@@ -8,16 +9,5 @@ export type ProjectSectionData = {
   entries: TimelineEntry[]
 }
 
-type ProjectsData = {
-  sections: ProjectSectionData[]
-}
-
-export const projectSections = (projectsData as ProjectsData).sections
-  .map((section) => ({
-    ...section,
-    entries: section.entries
-      .filter((entry) => entry.websiteVisible !== false)
-      .sort((first, second) => (first.websiteOrder ?? Number.MAX_SAFE_INTEGER) - (second.websiteOrder ?? Number.MAX_SAFE_INTEGER)),
-  }))
-  .sort((first, second) => (first.websiteOrder ?? Number.MAX_SAFE_INTEGER) - (second.websiteOrder ?? Number.MAX_SAFE_INTEGER))
+export const projectSections = projectContent(language)
 export const projectEntries = projectSections.flatMap((section) => section.entries)

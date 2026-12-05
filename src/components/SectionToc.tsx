@@ -1,3 +1,4 @@
+import { t } from '../i18n'
 import { memo, useEffect, useLayoutEffect, useRef, useState } from 'react'
 import { navItems } from '../data/portfolio'
 import { projectSections } from '../data/projects'
@@ -126,7 +127,7 @@ export const SectionToc = memo(function SectionToc() {
   return (
     <nav
       className={tocClassName}
-      aria-label="페이지 목차"
+      aria-label={t("페이지 목차")}
     >
       <ol className="section-toc-list" ref={tocListRef}>
         {navItems.map((item) => {
@@ -155,7 +156,7 @@ export const SectionToc = memo(function SectionToc() {
                 <ol
                   ref={projectSublistRef}
                   aria-hidden={!isProjectsActive}
-                  aria-label="프로젝트 목차"
+                  aria-label={t("프로젝트 목차")}
                   className="section-toc-sublist"
                   id="section-toc-project-list"
                 >

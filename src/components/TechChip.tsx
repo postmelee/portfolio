@@ -1,3 +1,4 @@
+import { t } from '../i18n'
 import { getTechnologyLink } from '../data/technologyLinks'
 
 type TechChipProps = {
@@ -64,7 +65,7 @@ type TechChipListProps = {
 }
 
 export function TechChipList({
-  ariaLabel = '기술 스택',
+  ariaLabel = t('기술 스택'),
   className,
   highlightedItems,
   highlightedTooltip,

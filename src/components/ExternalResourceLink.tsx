@@ -11,7 +11,9 @@ type ExternalResourceLinkProps = {
   className?: string
   href: string
   label?: string
-  variant?: 'primary' | 'secondary'
+  variant?: 'primary' | 'secondary' | 'list'
+  subtitle?: string
+  format?: string
 }
 
 type ResourceMeta = {
@@ -85,6 +87,8 @@ export function ExternalResourceLink({
   className,
   href,
   label,
+  subtitle,
+  format,
   variant = 'secondary',
 }: ExternalResourceLinkProps) {
   const [faviconFailed, setFaviconFailed] = useState(false)
@@ -119,7 +123,10 @@ export function ExternalResourceLink({
           <meta.Icon strokeWidth={1.8} />
         )}
       </span>
-      <span>{meta.label}</span>
+      <span className="resource-link-copy">
+        <span className="resource-link-label">{variant === 'list' ? label ?? meta.label : meta.label}{format ? <span className="resource-link-format">{format}</span> : null}</span>
+        {subtitle ? <span className="resource-link-subtitle">{subtitle}</span> : null}
+      </span>
       <ExternalLink className="resource-link-external" strokeWidth={1.8} aria-hidden="true" />
     </a>
   )

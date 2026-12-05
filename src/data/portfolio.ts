@@ -1,3 +1,4 @@
+import { localized } from '../i18n'
 export type TextSegment = {
   text: string
   href?: string
@@ -48,9 +49,9 @@ export const navItems = [
   { id: 'contact', label: 'Contact' },
 ] as const
 
-export const heroStatement = '개인의 경험을 모두의 공감으로 확장하고, 소프트웨어로 문제를 해결합니다.'
+export const heroStatement = localized('개인의 경험을 모두의 공감으로 확장하고, 소프트웨어로 문제를 해결합니다.')
 
-export const aboutBullets: BulletItem[] = [
+const aboutBulletsSource: BulletItem[] = [
   {
     segments: [
       { text: '사용자 경험을 증진하기 위하여 끊임없이 의심하며, 서비스가 살아있다고 느낄 수 있도록 노력합니다.' },
@@ -95,7 +96,7 @@ export const skills = [
   },
 ]
 
-export const awards: SimpleEntry[] = [
+const awardsSource: SimpleEntry[] = [
   {
     id: 'openai-codex-for-open-source-2026',
     title: 'OpenAI Codex for Open Source — Selected Maintainer',
@@ -193,7 +194,7 @@ export const awards: SimpleEntry[] = [
   },
 ]
 
-export const education: SimpleEntry[] = [
+const educationSource: SimpleEntry[] = [
   {
     id: 'kangnam-university',
     title: '강남대학교 소프트웨어공학부',
@@ -206,3 +207,9 @@ export const education: SimpleEntry[] = [
     ],
   },
 ]
+
+export const aboutBullets = localized(aboutBulletsSource)
+
+export const awards = localized(awardsSource)
+
+export const education = localized(educationSource)

@@ -1,32 +1,12 @@
-<svg width="1200" height="627" viewBox="0 0 1200 627" fill="none" xmlns="http://www.w3.org/2000/svg">
-  <defs>
-    <clipPath id="portraitClip">
-      <circle cx="966" cy="330" r="166"/>
-    </clipPath>
-  </defs>
-
-  <rect width="1200" height="627" fill="white"/>
+<svg width="1200" height="627" viewBox="0 0 1200 627" xmlns="http://www.w3.org/2000/svg">
+  <rect width="1200" height="627" fill="#FFFFFF"/>
+  <path d="M92 437H1108" stroke="#BDBDBD" stroke-width="2"/>
 
   <g font-family="Noto Sans KR, sans-serif">
-    <text x="92" y="99" font-size="17" font-weight="650" letter-spacing="1.6" fill="#7A8494">Portfolio</text>
-
-    <text x="90" y="181" font-size="68" font-weight="760" letter-spacing="-2.6" fill="#171C26">이태규</text>
-    <text x="94" y="232" font-size="24" font-weight="650" letter-spacing="-0.3" fill="#263246">Frontend Developer | Open Source Maintainer &amp; Collaborator</text>
-    <text x="94" y="274" font-size="24" font-weight="550" letter-spacing="-0.4" fill="#737D8C">강남대학교 소프트웨어응용학부</text>
-
-    <text x="92" y="402" font-size="39" font-weight="720" letter-spacing="-1.2" fill="#202734">개인의 경험을 모두의 공감으로 확장하고,</text>
-    <text x="92" y="462" font-size="39" font-weight="720" letter-spacing="-1.2" fill="#202734">소프트웨어로 문제를 해결합니다.</text>
-
-    <text x="92" y="552" font-size="18" font-weight="500" letter-spacing="-0.1" fill="#737D8C">meleeisdeveloping@gmail.com  ·  linkedin.com/in/postmelee</text>
+    <text data-field="name" x="92" y="198" font-size="88" font-weight="800" letter-spacing="-2.5" fill="#111111">이태규</text>
+    <text x="92" y="255" font-size="27" font-weight="550" fill="#383838">Frontend Engineer | Open Source Maintainer &amp; Collaborator</text>
+    <text data-field="statement0" x="92" y="337" font-size="40" font-weight="700" letter-spacing="-0.7" fill="#171717">개인의 경험을 모두의 공감으로 확장하고,</text>
+    <text data-field="statement1" x="92" y="390" font-size="40" font-weight="700" letter-spacing="-0.7" fill="#171717">소프트웨어로 문제를 해결합니다.</text>
+    <text x="92" y="492" font-size="28" font-weight="550" fill="#383838">meleeisdeveloping@gmail.com  ·  linkedin.com/in/postmelee</text>
   </g>
-
-  <image
-    href="linkedin-profile.jpg"
-    x="800"
-    y="164"
-    width="332"
-    height="332"
-    preserveAspectRatio="xMidYMid slice"
-    clip-path="url(#portraitClip)"
-  />
 </svg>

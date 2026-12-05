@@ -1,3 +1,4 @@
+import { t } from '../i18n'
 import { useEffect, useRef, useState, type ReactNode } from 'react'
 import {
   Check,
@@ -47,8 +48,8 @@ const emailHref = contactHrefByLabel.get('Email')
 const emailAddress = emailHref?.startsWith('mailto:') ? emailHref.replace('mailto:', '') : undefined
 
 const menuItems: MenuItem[] = [
-  { Icon: Home, href: '#top', label: '홈으로' },
-  ...(emailAddress ? [{ Icon: Copy, label: '이메일 복사', onSelect: 'copyEmail' as const }] : []),
+  { Icon: Home, href: '#top', label: t('홈으로') },
+  ...(emailAddress ? [{ Icon: Copy, label: t('이메일 복사'), onSelect: 'copyEmail' as const }] : []),
   {
     Icon: LiquidPortfolioIcon,
     external: true,
@@ -59,7 +60,7 @@ const menuItems: MenuItem[] = [
     Icon: NotebookPen,
     external: true,
     href: contactHrefByLabel.get('Blog'),
-    label: '블로그',
+    label: t('블로그'),
   },
   {
     Icon: GitHubLogo,
@@ -77,7 +78,7 @@ const menuItems: MenuItem[] = [
     Icon: Mail,
     external: true,
     href: contactHrefByLabel.get('Email'),
-    label: '이메일 보내기',
+    label: t('이메일 보내기'),
   },
 ]
 
@@ -191,7 +192,7 @@ export function ChromeHeader() {
       <div className={`header-menu ${open ? 'header-menu-open' : ''}`}>
         <button
           aria-expanded={open}
-          aria-label={open ? '메뉴 닫기' : '메뉴 열기'}
+          aria-label={open ? t('메뉴 닫기') : t('메뉴 열기')}
           className="menu-trigger"
           type="button"
           onClick={() => setOpen((current) => !current)}
@@ -204,7 +205,7 @@ export function ChromeHeader() {
           className={`menu-panel ${open ? 'menu-panel-open' : ''}`}
           inert={!open}
         >
-          <nav className="menu-content" aria-label="빠른 메뉴">
+          <nav className="menu-content" aria-label={t("빠른 메뉴")}>
             <MenuSection>
               {menuItems.map((item) => (
                 <MenuRow
@@ -224,7 +225,7 @@ export function ChromeHeader() {
           ) : (
             <Copy className="copy-toast-icon" strokeWidth={1.9} aria-hidden="true" />
           )}
-          <span>{copyToastStatus === 'copied' ? '이메일이 복사되었습니다' : '복사에 실패했습니다'}</span>
+          <span>{copyToastStatus === 'copied' ? t('이메일이 복사되었습니다') : t('복사에 실패했습니다')}</span>
         </div>
       ) : null}
     </header>

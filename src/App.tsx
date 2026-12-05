@@ -1,3 +1,4 @@
+import { t } from './i18n'
 import { useEffect, useLayoutEffect, useRef, useState } from 'react'
 import {
   ArrowUp,
@@ -164,10 +165,10 @@ function PortfolioDocument() {
         <section className="hero-section" id="about">
           <div className="hero-copy">
             <Text as="h1" variant="display">
-              <span className="hero-title-line">제품과 오픈소스를 만드는 </span>
+              <span className="hero-title-line">{t("제품과 오픈소스를 만드는")}</span>
               <PressureTitleText
                 className="hero-title-line hero-title-emphasis"
-                text="프론트엔드 개발자"
+                text={t("프론트엔드 개발자")}
               />
             </Text>
             <Text className="hero-statement">{heroStatement}</Text>
@@ -361,7 +362,7 @@ function EmailContactLine({
 }) {
   return (
     <div className="contact-email-row">
-      <a className="contact-email contact-email-link" href={href} aria-label="이메일 보내기">
+      <a className="contact-email contact-email-link" href={href} aria-label={t("이메일 보내기")}>
         <Mail className="contact-email-icon" strokeWidth={1.8} aria-hidden="true" />
         <span>{emailAddress}</span>
       </a>
@@ -426,7 +427,7 @@ function EmailCopyButton({
     <button
       className={classes}
       type="button"
-      aria-label="이메일 주소 복사"
+      aria-label={t("이메일 주소 복사")}
       onClick={handleCopy}
     >
       {copied ? (
@@ -434,7 +435,7 @@ function EmailCopyButton({
       ) : (
         <Copy className="contact-copy-icon" strokeWidth={1.9} aria-hidden="true" />
       )}
-      <span>{copied ? '복사됨' : '복사'}</span>
+      <span>{copied ? t('복사됨') : t('복사')}</span>
     </button>
   )
 }
@@ -487,7 +488,7 @@ function FooterContactSection() {
           Contact
         </Text>
         <Text as="p" variant="markdownH1" className="footer-contact-heading">
-          함께 해결할 문제가 있다면
+          {t("함께 해결할 문제가 있다면")}
         </Text>
         {emailAddress && emailLink ? (
           <div className="footer-contact-email-row">
@@ -501,18 +502,18 @@ function FooterContactSection() {
           </div>
         ) : null}
         <Text className="footer-contact-note">
-          제품, 오픈소스, 프론트엔드 개발과 관련된 이야기를 편하게 보내주세요.
+          {t("제품, 오픈소스, 프론트엔드 개발과 관련된 이야기를 편하게 보내주세요.")}
         </Text>
       </div>
       <a
         className={backToTopClassName}
         href="#top"
         aria-hidden={!isBackToTopVisible}
-        aria-label="맨 위로 이동"
+        aria-label={t("맨 위로 이동")}
         tabIndex={isBackToTopVisible ? undefined : -1}
       >
         <ArrowUp className="footer-back-to-top-icon" strokeWidth={1.9} aria-hidden="true" />
-        <span>맨 위로</span>
+        <span>{t("맨 위로")}</span>
       </a>
     </section>
   )
@@ -520,8 +521,8 @@ function FooterContactSection() {
 
 function SiteFooter() {
   return (
-    <footer className="site-footer" aria-label="사이트 정보">
-      <span>© 2026. 이태규</span>
+    <footer className="site-footer" aria-label={t("사이트 정보")}>
+      <span>{t("© 2026. 이태규")}</span>
       <span>Frontend Developer</span>
     </footer>
   )

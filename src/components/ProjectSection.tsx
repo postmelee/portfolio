@@ -1,4 +1,8 @@
-import type { LinkItem, TimelineEntry } from '../data/portfolio'
+import { language } from '../i18n'
+import { projectPath } from '../data/site.mjs'
+import { t } from '../i18n'
+import type { TimelineEntry } from '../data/portfolio'
+import { projectResources, type ResourceItem } from '../data/project-resources.mjs'
 import type { ReactNode } from 'react'
 import { BulletList } from './BulletList'
 import { ExternalResourceLink } from './ExternalResourceLink'
@@ -10,37 +14,33 @@ type ProjectSectionProps = {
   omitId?: boolean
 }
 
-function LinkRail({ title, links }: { title: string; links: LinkItem[] }) {
+function LinkRail({ title, links }: { title: string; links: (ResourceItem & { sources?: ResourceItem[] })[] }) {
   return (
     <div className="link-rail">
       <Text as="span" variant="caption">{title}</Text>
-      <div>
-        {links.map((link) => (
-          <ExternalResourceLink key={link.href} href={link.href} label={link.label} />
+      <ul className="resource-list">
+        {links.map(({ sources, ...link }) => (
+          <li key={link.href}>
+            <ExternalResourceLink {...link} variant="list" />
+            {sources?.length ? <ul className="resource-evidence-list">
+              {sources.map(source => <li key={source.href}><ExternalResourceLink {...source} variant="list" /></li>)}
+            </ul> : null}
+          </li>
         ))}
-      </div>
+      </ul>
     </div>
   )
 }
 
-function ProjectResources({
-  className,
-  entry,
-}: {
-  className?: string
-  entry: TimelineEntry
-}) {
-  if (!entry.url && !entry.links?.length && !entry.awards?.length) {
-    return null
-  }
+function ProjectResources({ className, entry }: { className?: string; entry: TimelineEntry }) {
+  const { primary, links, awards } = projectResources(entry, language)
+  if (!primary && !links.length && !awards.length) return null
 
   return (
     <div className={className ? `project-resources ${className}` : 'project-resources'}>
-      {entry.url ? (
-        <ExternalResourceLink className="project-url" href={entry.url} variant="primary" />
-      ) : null}
-      {entry.links?.length ? <LinkRail title="Links" links={entry.links} /> : null}
-      {entry.awards?.length ? <LinkRail title="Awards" links={entry.awards} /> : null}
+      {primary ? <ExternalResourceLink className="project-url" href={primary.href} variant="primary" /> : null}
+      {links.length ? <LinkRail title={language === 'en' ? 'Resources' : '자료'} links={links} /> : null}
+      {awards.length ? <LinkRail title={language === 'en' ? 'Awards' : '수상'} links={awards} /> : null}
     </div>
   )
 }
@@ -48,7 +48,7 @@ function ProjectResources({
 function ProjectMeta({ entry }: { entry: TimelineEntry }) {
   return (
     <div className="project-meta">
-      <Text as="h3" variant="projectTitle"><a className="project-detail-link" href={`./projects/${encodeURIComponent(entry.id)}.html`}>{entry.title}</a></Text>
+      <Text as="h3" variant="projectTitle"><a className="project-detail-link" href={projectPath(entry.id, language)}>{entry.title}</a></Text>
       {entry.role || entry.period ? (
         <div className="project-role">
           {entry.role ? (
@@ -101,10 +101,10 @@ function ProjectStackSection({ entry }: { entry: TimelineEntry }) {
   }
 
   const highlightedStacks = entry.highlightedStacks ?? []
-  const highlightedTooltip = '내가 구현 및 사용한 기술'
+  const highlightedTooltip = t('내가 구현 및 사용한 기술')
 
   return (
-    <ProjectDetailSection title="사용 기술">
+    <ProjectDetailSection title={t("사용 기술")}>
       <div className="project-stack-strip">
         <TechChipList
           className="project-stack-list"
@@ -123,7 +123,7 @@ function ProjectBody({ entry }: { entry: TimelineEntry }) {
       {entry.description ? <ProjectSummary description={entry.description} /> : null}
       <ProjectStackSection entry={entry} />
       {entry.bullets.length > 0 ? (
-        <ProjectDetailSection title="구현 내용">
+        <ProjectDetailSection title={t("구현 내용")}>
           <BulletList items={entry.bullets} />
         </ProjectDetailSection>
       ) : null}
