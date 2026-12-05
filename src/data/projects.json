@@ -445,7 +445,7 @@
           "role": "Maintainer",
           "status": "maintaining",
           "url": "https://github.com/postmelee/rhwp-slack",
-          "description": "Slack에서 HWP/HWPX를 확인하고 외부 브라우저에서 편집한 뒤 같은 스레드로 돌아오는 무료 베타 서비스입니다. 설치부터 오류 안내까지 제품 흐름을 설계·운영합니다.",
+          "description": "Slack Marketplace에서 설치할 수 있는 무료 공개 베타입니다. Slack에 공유된 HWP/HWPX를 PDF와 이미지로 미리 보고, 브라우저에서 편집한 결과를 원본 스레드에 새 파일로 저장합니다.",
           "stacks": [
             "TypeScript",
             "Node.js",
@@ -519,7 +519,7 @@
                 {
                   "segments": [
                     {
-                      "text": "Marketplace 등재 전 무료 베타로 운영하며 원본·편집본과 임시 서버 처리의 보관 범위를 안내"
+                      "text": "Slack Marketplace에 공개했습니다. 문서 원본·편집본·변환 결과는 Slack에 저장하고, 서버는 요청을 처리하는 동안 문서를 임시로 다룹니다."
                     }
                   ]
                 }
@@ -528,12 +528,16 @@
           ],
           "links": [
             {
-              "label": "서비스·시연",
-              "href": "https://rhwp-slack.pages.dev/"
+              "label": "Slack Marketplace",
+              "href": "https://slack.com/marketplace/A0C329NJ85C-rhwp"
+            },
+            {
+              "label": "서비스 홈페이지",
+              "href": "https://rhwp-bot.pages.dev/"
             },
             {
               "label": "사용 안내",
-              "href": "https://rhwp-slack.pages.dev/guide/"
+              "href": "https://rhwp-bot.pages.dev/guide/"
             },
             {
               "label": "로그인 복구 구현",
@@ -591,14 +595,14 @@
                 {
                   "segments": [
                     {
-                      "text": "현재 공개 안정 버전 v0.1.3은 rhwp v0.9.0을 포함하며 NSIS·MSI·AppImage·DEB·RPM 배포 제공"
+                      "text": "공개 버전 v0.1.4는 rhwp v0.9.1을 포함합니다. Windows x64는 NSIS·MSI, Linux는 x64 AppImage·DEB·RPM과 ARM64 DEB를 배포합니다."
                     }
                   ]
                 },
                 {
                   "segments": [
                     {
-                      "text": "Windows 코드 서명 부재와 설치 방식별 제한을 숨기지 않고 설치·문제 해결 안내에 구분"
+                      "text": "Windows 설치 파일은 아직 코드 서명되지 않았습니다. Smart App Control이 활성화된 환경에서는 설치가 차단될 수 있습니다."
                     }
                   ]
                 }
@@ -1454,11 +1458,11 @@
                       "text": "GitHub Releases 기준 DMG 누적 다운로드 "
                     },
                     {
-                      "text": "8,355회",
+                      "text": "14,499회",
                       "href": "https://github.com/postmelee/alhangeul-macos/releases"
                     },
                     {
-                      "text": "를 기록(2026.09.14 기준)"
+                      "text": "를 기록했습니다(2026.12.05 기준, 설치·고유 사용자 수가 아닌 DMG 다운로드 합계)."
                     }
                   ]
                 },
@@ -1488,21 +1492,21 @@
             {
               "segments": [
                 {
-                  "text": "공개 v0.2.4에서 편집 오류 복구와 로컬 글꼴 경험 보강"
+                  "text": "공개 v0.2.8에서 Polaris Office 형식으로 인식된 HWP의 Spotlight 검색 보완"
                 }
               ],
               "children": [
                 {
                   "segments": [
                     {
-                      "text": "복구 결과를 안내하고 같은 창에서 편집·저장을 이어가도록 구성"
+                      "text": "Polaris Office가 등록한 HWP 파일 유형을 Spotlight importer가 인식하도록 수정했습니다. 실제 Mac에서 Finder·Spotlight 본문 검색과 Sparkle 업데이트를 검증했습니다."
                     }
                   ]
                 },
                 {
                   "segments": [
                     {
-                      "text": "rhwp v0.9.0을 고정해 반영하고, 설치 글꼴·가져온 글꼴을 문서 조판과 화면·PDF 출력에 연결"
+                      "text": "rhwp v0.9.1을 포함한 서명·공증 DMG를 Intel과 Apple Silicon 공용으로 배포합니다. 사용자 환경별 검색 차이는 공개 이슈 #587에서 추적합니다."
                     }
                   ]
                 }
@@ -1738,8 +1742,8 @@
               "href": "https://postmelee.github.io/alhangeul-macos/"
             },
             {
-              "label": "현재 업데이트 안내",
-              "href": "https://postmelee.github.io/alhangeul-macos/updates/v0.2.4.html"
+              "label": "v0.2.8 릴리스 노트",
+              "href": "https://github.com/postmelee/alhangeul-macos/releases/tag/v0.2.8"
             }
           ]
         },
