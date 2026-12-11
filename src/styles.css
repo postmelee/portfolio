@@ -1180,15 +1180,24 @@ a:hover {
 
 .project-category + .project-category {
   padding-top: clamp(22px, 2.8vw, 34px);
-  border-top: 1px solid rgba(29, 29, 31, 0.08);
 }
 
 .project-category-title {
-  margin: 0 0 18px;
-  color: var(--text);
-  font-size: clamp(24px, 2.2vw, 32px);
-  font-weight: 730;
-  line-height: 1.16;
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  margin: 0;
+  color: var(--muted);
+  font-size: 14px;
+  font-weight: 650;
+  line-height: 1.4;
+}
+
+.project-category-title::after {
+  content: '';
+  flex: 1;
+  height: 1px;
+  background: var(--hairline);
 }
 
 .skill-grid {
@@ -1394,8 +1403,8 @@ a:hover {
   box-shadow: 0 0 0 4px rgba(40, 167, 93, 0.12);
 }
 
-.project-url {
-  margin-top: 12px;
+.project-resources-desktop .project-url {
+  margin-top: 20px;
 }
 
 .project-resources {
@@ -1434,7 +1443,7 @@ a:hover {
   color: var(--accent);
   font-size: 13px;
   font-weight: 700;
-  box-shadow: 0 10px 22px rgba(0, 113, 227, 0.08);
+  box-shadow: 0 3px 8px rgba(0, 113, 227, 0.06);
 }
 
 .resource-link-primary:hover {
@@ -2041,7 +2050,34 @@ a:hover {
   }
 }
 
-.project-detail-link { color: inherit; text-decoration: underline; text-decoration-color: #a9b1b6; text-underline-offset: .19em; }
+.project-detail-link {
+  display: block;
+  color: inherit;
+  text-decoration: none;
+}
+
+.project-detail-link .text-projectTitle {
+  overflow-wrap: anywhere;
+}
+
+.project-detail-cue {
+  display: inline-block;
+  margin-top: 10px;
+  color: var(--accent);
+  font-size: 14px;
+  font-weight: 600;
+}
+
+.project-detail-link:hover .project-detail-cue,
+.project-detail-link:focus-visible .project-detail-cue {
+  text-decoration: underline;
+  text-underline-offset: .2em;
+}
+
+.project-detail-link:focus-visible {
+  outline: 2px solid var(--accent);
+  outline-offset: 4px;
+}
 
 /* Language navigation is available in both desktop and compact headers. */
 .header-content { grid-template-columns: minmax(0, auto) auto minmax(0, 1fr) auto; gap: 16px; }

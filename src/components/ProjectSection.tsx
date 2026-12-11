@@ -48,23 +48,28 @@ function ProjectResources({ className, entry }: { className?: string; entry: Tim
 function ProjectMeta({ entry }: { entry: TimelineEntry }) {
   return (
     <div className="project-meta">
-      <Text as="h3" variant="projectTitle"><a className="project-detail-link" href={projectPath(entry.id, language)}>{entry.title}</a></Text>
-      {entry.role || entry.period ? (
-        <div className="project-role">
-          {entry.role ? (
-            <Text as="div" variant="meta" className="project-role-line">
-              <span>{entry.role}</span>
-              {entry.status === 'maintaining' ? (
-                <span className="project-status project-status-maintaining">
-                  <span aria-hidden="true" />
-                  Maintaining
-                </span>
-              ) : null}
-            </Text>
-          ) : null}
-          {entry.period ? <Text as="div" variant="meta">{entry.period}</Text> : null}
-        </div>
-      ) : null}
+      <a className="project-detail-link" href={projectPath(entry.id, language)}>
+        <Text as="h3" variant="projectTitle">{entry.title}</Text>
+        {entry.role || entry.period ? (
+          <div className="project-role">
+            {entry.role ? (
+              <Text as="div" variant="meta" className="project-role-line">
+                <span>{entry.role}</span>
+                {entry.status === 'maintaining' ? (
+                  <span className="project-status project-status-maintaining">
+                    <span aria-hidden="true" />
+                    Maintaining
+                  </span>
+                ) : null}
+              </Text>
+            ) : null}
+            {entry.period ? <Text as="div" variant="meta">{entry.period}</Text> : null}
+          </div>
+        ) : null}
+        <span className="project-detail-cue">
+          {language === 'ko' ? '작업 내용 보기' : 'Explore my work'} <span aria-hidden="true">→</span>
+        </span>
+      </a>
       <ProjectResources className="project-resources-desktop" entry={entry} />
     </div>
   )
