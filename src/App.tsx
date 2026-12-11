@@ -6,7 +6,6 @@ import {
   Copy,
   ExternalLink,
   Mail,
-  NotebookPen,
 } from 'lucide-react'
 import { BulletList } from './components/BulletList'
 import { ChromeHeader } from './components/ChromeHeader'
@@ -19,7 +18,8 @@ import { Text } from './components/Text'
 import {
   GitHubLogo,
   LinkedInLogo,
-  LiquidPortfolioIcon,
+  BlogIcon,
+  MediumLogo,
   type IconComponent,
 } from './components/icons'
 import {
@@ -47,10 +47,10 @@ const heroLines = {
 
 const contactIconByLabel = new Map<string, IconComponent>([
   ['Email', Mail],
-  ['Liquid Portfolio', LiquidPortfolioIcon],
   ['Github', GitHubLogo],
   ['LinkedIn', LinkedInLogo],
-  ['Blog', NotebookPen],
+  ['Blog', BlogIcon],
+  ['Medium', MediumLogo],
 ])
 
 const workSection = projectSections.find((section) => section.id === 'experience')
@@ -565,6 +565,8 @@ function ContactLinkList({
           <a
             key={link.href}
             className="contact-link"
+            aria-label={displayLabel}
+            title={displayLabel}
             href={link.href}
             target={isExternal ? '_blank' : undefined}
             rel={isExternal ? 'noreferrer' : undefined}

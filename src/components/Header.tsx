@@ -3,14 +3,14 @@ import { memo } from 'react'
 import { LanguageSwitcher } from './LanguageSwitcher'
 import {
   Mail,
-  NotebookPen,
 } from 'lucide-react'
 import profileImage from '../assets/profile-about.jpg'
 import { contactLinks } from '../data/portfolio'
 import {
   GitHubLogo,
   LinkedInLogo,
-  LiquidPortfolioIcon,
+  BlogIcon,
+  MediumLogo,
   type IconComponent,
 } from './icons'
 
@@ -31,10 +31,10 @@ type HeaderContentProps = {
 const contactHrefByLabel = new Map(contactLinks.map((link) => [link.label, link.href]))
 
 const headerActionCandidates: HeaderActionCandidate[] = [
-  { Icon: LiquidPortfolioIcon, href: contactHrefByLabel.get('Liquid Portfolio'), label: 'Liquid Portfolio' },
   { Icon: GitHubLogo, href: contactHrefByLabel.get('Github'), label: 'GitHub' },
   { Icon: LinkedInLogo, href: contactHrefByLabel.get('LinkedIn'), label: 'LinkedIn' },
-  { Icon: NotebookPen, href: contactHrefByLabel.get('Blog'), label: 'Blog' },
+  { Icon: BlogIcon, href: contactHrefByLabel.get('Blog'), label: 'Blog' },
+  { Icon: MediumLogo, href: contactHrefByLabel.get('Medium'), label: 'Medium' },
   { Icon: Mail, href: contactHrefByLabel.get('Email'), label: 'Email' },
 ]
 
@@ -64,6 +64,7 @@ export const HeaderContent = memo(function HeaderContent({
           return (
             <a
               className="header-action-link"
+              aria-label={action.label}
               href={action.href}
               key={action.label}
               rel={isExternal ? 'noreferrer' : undefined}

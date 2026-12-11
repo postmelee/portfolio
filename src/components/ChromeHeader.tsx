@@ -6,14 +6,14 @@ import {
   ExternalLink,
   Home,
   Mail,
-  NotebookPen,
 } from 'lucide-react'
 import { contactLinks } from '../data/portfolio'
 import { HeaderContent } from './Header'
 import {
   GitHubLogo,
   LinkedInLogo,
-  LiquidPortfolioIcon,
+  BlogIcon,
+  MediumLogo,
   type IconComponent,
 } from './icons'
 
@@ -51,16 +51,16 @@ const menuItems: MenuItem[] = [
   { Icon: Home, href: '#top', label: t('홈으로') },
   ...(emailAddress ? [{ Icon: Copy, label: t('이메일 복사'), onSelect: 'copyEmail' as const }] : []),
   {
-    Icon: LiquidPortfolioIcon,
-    external: true,
-    href: contactHrefByLabel.get('Liquid Portfolio'),
-    label: 'Liquid Portfolio',
-  },
-  {
-    Icon: NotebookPen,
+    Icon: BlogIcon,
     external: true,
     href: contactHrefByLabel.get('Blog'),
     label: t('블로그'),
+  },
+  {
+    Icon: MediumLogo,
+    external: true,
+    href: contactHrefByLabel.get('Medium'),
+    label: 'Medium',
   },
   {
     Icon: GitHubLogo,
