@@ -49,8 +49,6 @@ export const navItems = [
   { id: 'contact', label: 'Contact' },
 ] as const
 
-export const heroStatement = localized('개인의 경험을 모두의 공감으로 확장하고, 소프트웨어로 문제를 해결합니다.')
-
 const aboutBulletsSource: BulletItem[] = [
   {
     segments: [

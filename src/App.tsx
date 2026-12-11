@@ -1,4 +1,4 @@
-import { t } from './i18n'
+import { language, t } from './i18n'
 import { useEffect, useLayoutEffect, useRef, useState } from 'react'
 import {
   ArrowUp,
@@ -27,11 +27,23 @@ import {
   awards,
   contactLinks,
   education,
-  heroStatement,
   skills,
 } from './data/portfolio'
 import { projectSections } from './data/projects'
 import { ACTIVE_SECTION_SYNC_EVENT } from './useActiveSection'
+
+const heroLines = {
+  ko: [
+    ['개인의 ', '경험', '을'],
+    ['모두의 ', '공감', '으로 확장하고,'],
+    ['소프트웨어로 ', '문제', '를 해결합니다.'],
+  ],
+  en: [
+    ['I turn personal ', 'experience', ''],
+    ['into shared ', 'understanding', ''],
+    ['and solve ', 'problems', ' through software.'],
+  ],
+}
 
 const contactIconByLabel = new Map<string, IconComponent>([
   ['Email', Mail],
@@ -165,13 +177,12 @@ function PortfolioDocument() {
         <section className="hero-section" id="about">
           <div className="hero-copy">
             <Text as="h1" variant="display">
-              <span className="hero-title-line">{t("제품과 오픈소스를 만드는")}</span>
-              <PressureTitleText
-                className="hero-title-line hero-title-emphasis"
-                text={t("프론트엔드 개발자")}
-              />
+              {heroLines[language].map(([before, word, after]) => (
+                <span className="hero-title-line" key={word}>
+                  {before}<PressureTitleText className="hero-title-emphasis" text={word} />{after}{' '}
+                </span>
+              ))}
             </Text>
-            <Text className="hero-statement">{heroStatement}</Text>
             <BulletList items={aboutBullets} />
             <ContactSection />
           </div>
@@ -184,6 +195,7 @@ function PortfolioDocument() {
 
         <section className="timeline-section projects-section" id="projects">
           <SectionTitle title="Projects" />
+          <Text className="projects-intro">{t("제품과 오픈소스를 만듭니다.")}</Text>
           <div className="project-category-list">
             {portfolioProjectSections.map((section) => (
               <section
@@ -488,7 +500,12 @@ function FooterContactSection() {
           Contact
         </Text>
         <Text as="p" variant="markdownH1" className="footer-contact-heading">
-          {t("함께 해결할 문제가 있다면")}
+          {language === 'ko'
+            ? <>제 꿈은 <strong>도서관</strong>을 만드는 것입니다.</>
+            : <>My dream is to build a <strong>library</strong>.</>}
+        </Text>
+        <Text className="footer-contact-note">
+          {t("누구나에게 열린 공간, 모두가 함께할 수 있는 시간을 제공하는 도서관의 무조건적인 사랑을 후세에 나누고 싶습니다.")}
         </Text>
         {emailAddress && emailLink ? (
           <div className="footer-contact-email-row">
@@ -501,8 +518,8 @@ function FooterContactSection() {
             />
           </div>
         ) : null}
-        <Text className="footer-contact-note">
-          {t("제품, 오픈소스, 프론트엔드 개발과 관련된 이야기를 편하게 보내주세요.")}
+        <Text className="footer-contact-invitation">
+          {t("비슷한 꿈을 꾸거나 이 꿈에 공감하신다면 반갑습니다. 제품이나 오픈소스에 관해 궁금한 점이 있거나 함께 풀어보고 싶은 문제가 있다면 편하게 연락 주세요.")}
         </Text>
       </div>
       <a
@@ -523,7 +540,7 @@ function SiteFooter() {
   return (
     <footer className="site-footer" aria-label={t("사이트 정보")}>
       <span>{t("© 2026. 이태규")}</span>
-      <span>Frontend Developer</span>
+      <span>Software Engineer</span>
     </footer>
   )
 }

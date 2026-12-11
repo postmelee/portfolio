@@ -50,7 +50,7 @@ export const HeaderContent = memo(function HeaderContent({
           <img src={profileImage} alt="" />
         </span>
         <strong>{t("이태규")}</strong>
-        <span className="brand-role">Frontend Developer</span>
+        <span className="brand-role">Software Engineer</span>
       </a>
       <LanguageSwitcher />
       <nav
