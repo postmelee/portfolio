@@ -1,4 +1,6 @@
 {
+  "ctrbute": {"role":"Creator / Maintainer","technologies":["TypeScript","Canvas 2D","WebCodecs","PostgreSQL"],"ko":"공개 GitHub 활동 기반 저장소 연감·감사 카드와 브라우저 영상 생성","en":"Open-source yearbooks, thank-you cards, and in-browser MP4 video export."},
+  "autorag": {"role":"Open Source Contributor","technologies":["TypeScript","Vitest","Qwen"],"ko":"한글 문서와 PDF의 표에서 AI 답변의 출처 복구","en":"Restored sources for AI answers from HWP and PDF tables."},
   "rhwp": {"role":"Collaborator","technologies":["TypeScript","Canvas 2D","WebAssembly"],"ko":"웹 편집기의 스크롤 성능과 렌더링 검증 개선","en":"Improved scrolling performance and rendering checks in the web editor."},
   "chika-chika": {"role":"Frontend Developer (Early Team)","technologies":["React Native","TypeScript","Swift"],"ko":"치과 탐색·후기 iOS 앱 출시 참여","en":"Helped launch an iOS app for finding dentists and reading reviews."},
   "turtle-school": {"role":"Frontend Developer","technologies":["Next.js","Highcharts","Chart.js"],"ko":"입시 지원 흐름과 성적 시각화 구현","en":"Built the admissions workflow and visualized student performance."},

@@ -27,6 +27,7 @@ import {
   awards,
   contactLinks,
   education,
+  experienceNav,
   skills,
 } from './data/portfolio'
 import { projectSections } from './data/projects'
@@ -53,8 +54,6 @@ const contactIconByLabel = new Map<string, IconComponent>([
   ['Medium', MediumLogo],
 ])
 
-const workSection = projectSections.find((section) => section.id === 'experience')
-const portfolioProjectSections = projectSections.filter((section) => section.id !== 'experience')
 const pageEndTolerance = 2
 
 function readMaxScrollTop() {
@@ -193,31 +192,23 @@ function PortfolioDocument() {
           <SkillsSection groups={skills} />
         </section>
 
-        <section className="timeline-section projects-section" id="projects">
-          <SectionTitle title="Projects" />
-          <Text className="projects-intro">{t("제품과 오픈소스를 만듭니다.")}</Text>
+        <section className="timeline-section" id={experienceNav.id}>
+          <SectionTitle title={experienceNav.label} />
           <div className="project-category-list">
-            {portfolioProjectSections.map((section) => (
+            {projectSections.map((section) => (
               <section
                 className="project-category"
                 id={section.id}
                 key={section.id}
               >
                 <Text as="h3" variant="markdownH2" className="project-category-title">
-                  {section.title}
+                  {section.id === 'experience' ? experienceNav.workLabel : section.title}
                 </Text>
                 <ProjectList entries={section.entries} />
               </section>
             ))}
           </div>
         </section>
-
-        {workSection ? (
-          <section className="timeline-section" id={workSection.id}>
-            <SectionTitle title={workSection.title} />
-            <ProjectList entries={workSection.entries} />
-          </section>
-        ) : null}
 
         <section className="content-section" id="awards">
           <SectionTitle title="Awards and Honors" />

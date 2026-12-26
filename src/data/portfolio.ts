@@ -1,4 +1,4 @@
-import { localized } from '../i18n'
+import { language, localized } from '../i18n'
 export type TextSegment = {
   text: string
   href?: string
@@ -39,11 +39,16 @@ export type SimpleEntry = {
   bullets: BulletItem[]
 }
 
+export const experienceNav = {
+  id: 'projects',
+  label: language === 'ko' ? '경험' : 'Experience',
+  workLabel: language === 'ko' ? '창업과 실무' : 'Work',
+} as const
+
 export const navItems = [
   { id: 'about', label: 'About' },
   { id: 'skills', label: 'Skills' },
-  { id: 'projects', label: 'Projects' },
-  { id: 'experience', label: 'Work' },
+  experienceNav,
   { id: 'awards', label: 'Awards' },
   { id: 'education', label: 'Education' },
   { id: 'contact', label: 'Contact' },
@@ -96,12 +101,116 @@ export const skills = [
 
 const awardsSource: SimpleEntry[] = [
   {
+    id: 'autorag-2026',
+    title: 'Build with Qwen: AutoRAG Hackathon 2026 — 오픈소스 기여 트랙 대상',
+    period: '2026.12.10',
+    links: [
+      {
+        label: '공식 행사 안내',
+        href: 'https://luma.com/pcd9sjr8'
+      },
+      {
+        label: '병합된 PR #2408',
+        href: 'https://github.com/Marker-Inc-Korea/AutoRAG/pull/2408'
+      },
+      {
+        label: 'AutoRAG v2.17.5 릴리스',
+        href: 'https://github.com/Marker-Inc-Korea/AutoRAG/releases/tag/v2.17.5'
+      },
+      {
+        label: '수상 후기와 시연',
+        href: 'https://postmelee.github.io/blog/writing/autorag-hackathon-grand-prize/'
+      },
+      {
+        label: '3분 시연 영상',
+        href: 'https://drive.google.com/file/d/1s9GXFLzqBQuf3H4NqJYHv18svogA7rzb/view?usp=drivesdk'
+      }
+    ],
+    bullets: [
+      {
+        segments: [
+          {
+            text: 'Alibaba Cloud · Markr · Braincrew 공동 주최, 노마다마스 주관 (과학기술정보통신부 · 정보통신산업진흥원 후원)'
+          }
+        ],
+        children: [
+          {
+            segments: [
+              {
+                text: '외부 기여 PR 38건 중 개인 참가로 오픈소스 기여 트랙 대상(1위) 수상 (서울 코엑스)'
+              }
+            ]
+          },
+          {
+            segments: [
+              {
+                text: '다중 페이지 한글(.hwp/.hwpx)·PDF 표의 출처 오인용 해결 — PR #2408 병합 및 AutoRAG v2.17.5 정식 릴리스 반영 (검증 세트 거짓 쪽수 단정 12건→0건, PDF 14·19쪽 복원, 테스트 63건 통과)'
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  {
+    id: 'autorag-talk-2026',
+    title: 'AutoRAG Agent 오픈소스 컨퍼런스 2026 — 수상자 초청 발표',
+    period: '2026.12.14',
+    links: [
+      {
+        label: '발표 영상 (YouTube)',
+        href: 'https://youtu.be/PYVtWR4FBms?si=_XOnEKVXPcloEws0'
+      },
+      {
+        label: '발표 슬라이드와 대본',
+        href: 'https://postmelee.github.io/blog/assets/autorag-conference/slides.html'
+      },
+      {
+        label: '공식 행사 안내',
+        href: 'https://luma.com/1j9tw0oj'
+      },
+      {
+        label: '컨퍼런스 발표 후기',
+        href: 'https://postmelee.github.io/blog/writing/autorag-conference-2026/'
+      },
+      {
+        label: 'kordoc 후속 병합 PR 4건',
+        href: 'https://github.com/chrisryugj/kordoc/pulls?q=is%3Apr+author%3Apostmelee+is%3Amerged'
+      }
+    ],
+    bullets: [
+      {
+        segments: [
+          {
+            text: 'Markr · Braincrew 공동 주최, 노마다마스 · Upstage 협력 (과학기술정보통신부 · 정보통신산업진흥원 후원)'
+          }
+        ],
+        children: [
+          {
+            segments: [
+              {
+                text: '해커톤 대상 수상자 자격으로 10분 단독 세션 발표 (서울 섬유센터 Tex+Fa홀) — 한글 문서 편집기(rhwp) 유지보수 도메인 지식으로 RAG 출처 오류를 찾아낸 과정과 AI 출력 검증 원칙 공유'
+              }
+            ]
+          },
+          {
+            segments: [
+              {
+                text: '브레인크루·테디노트 공식 YouTube 발표 아카이브 공개, 대본 자막 연동 웹 슬라이드(한·영, 21장·47단계 애니메이션) 배포 및 발표 직후 기반 문서 파서(kordoc) 근본 원인 PR 4건 연속 병합'
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  {
     id: 'openai-codex-for-open-source-2026',
     title: 'OpenAI Codex for Open Source — Selected Maintainer',
-    period: '2026.07',
+    period: '2026.06',
     links: [
       { label: '프로그램 안내', href: 'https://developers.openai.com/community/codex-for-oss' },
-      { label: 'GitHub 프로필', href: 'https://github.com/postmelee' },
+      { label: '선정 확인서', href: 'https://github.com/postmelee/postmelee/blob/main/assets/codex-for-open-source/selection-confirmation-redacted.png' },
     ],
     bullets: [
       {
@@ -158,16 +267,18 @@ const awardsSource: SimpleEntry[] = [
   },
   {
     id: 'aict-startup',
-    title: '2021 경기도 대학생 융합기술 창업지원',
+    title: '2021 경기도 대학생 융합기술 창업지원사업 최종 합격',
     period: '2021.05',
     links: [
-      { label: 'YouTube', href: 'https://www.youtube.com/watch?v=xYOGsHthFtE' },
+      { label: '치카치카 최종 합격증', href: 'https://melee.notion.site/2021-60a27806147e4707a2905afb00de67ad' },
+      { label: '경기도 모집 공고', href: 'https://www.gg.go.kr/bbs/boardView.do?bIdx=18505740&bcIdx=&bsIdx=838&menuId=1534&page=1' },
+      { label: '팀 소개 영상', href: 'https://www.youtube.com/watch?v=xYOGsHthFtE' },
     ],
     bullets: [
       {
-        segments: [{ text: '2021 차세대융합기술연구원 X 서울대학교 X 경기도 대학생 창업 지원사업' }],
+        segments: [{ text: '경기도와 차세대융합기술연구원이 대학생의 우수 창업 아이템을 발굴해 지원하는 사업입니다. 치카치카는 최종 선정된 25개 팀 중 하나입니다.' }],
         children: [
-          { segments: [{ text: '지원금 5천만원' }] },
+          { segments: [{ text: '치카치카 5인 창업팀에서 iOS 프론트엔드를 담당했습니다.' }] },
           { segments: [{ text: '서울대학교 융합과학기술대학원 업무 공간 지원' }] },
         ],
       },
@@ -195,10 +306,10 @@ const awardsSource: SimpleEntry[] = [
 const educationSource: SimpleEntry[] = [
   {
     id: 'kangnam-university',
-    title: '강남대학교 소프트웨어공학부',
+    title: '강남대학교 소프트웨어응용학부',
     period: '2020.03 ~',
     bullets: [
-      { segments: [{ text: '강남대학교 소프트웨어공학부 재학중' }],
+      { segments: [{ text: '강남대학교 소프트웨어응용학부 재학 중' }],
       children: [
           { segments: [{ text: '2027. 02 졸업예정' }] },
       ],}

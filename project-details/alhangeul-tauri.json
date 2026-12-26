@@ -1,0 +1,19 @@
+[
+  {
+    "title": "Linux 사용자의 지연 제보에서 시작한 글꼴 검색 개선",
+    "paragraphs": [
+      "로컬 글꼴을 켜면 편집이 느리다는 제보를 받고 글꼴을 찾는 과정을 추적했습니다. 글꼴을 요청할 때마다 전체 목록을 다시 읽었습니다. 글꼴 이름과 별칭으로 색인을 만들어 필요한 후보만 확인하도록 바꿨습니다.",
+      "같은 10쪽 HWPX를 다시 여는 시간의 중앙값은 Linux에서 2.504초에서 0.636초로, Windows에서 18.255초에서 0.516초로 줄었습니다. 각 운영체제에서 동일한 가상 머신과 문서를 사용하고 로컬 글꼴과 Canvas2D를 켜고 5회씩 측정했습니다."
+    ],
+    "sources": [
+      {
+        "label": "문서 열기 성능 측정",
+        "href": "https://github.com/postmelee/alhangeul-tauri/blob/v0.1.1/mydocs/report/task_m010_97_report.md#L45-L65"
+      },
+      {
+        "label": "Windows·Linux v0.1.1 배포",
+        "href": "https://github.com/postmelee/alhangeul-tauri/releases/tag/v0.1.1"
+      }
+    ]
+  }
+]

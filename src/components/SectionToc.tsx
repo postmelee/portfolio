@@ -1,16 +1,14 @@
-import { t } from '../i18n'
+import { language, t } from '../i18n'
 import { memo, useEffect, useLayoutEffect, useRef, useState } from 'react'
-import { navItems } from '../data/portfolio'
+import { experienceNav, navItems } from '../data/portfolio'
 import { projectSections } from '../data/projects'
 import { useActiveSection } from '../useActiveSection'
 
 const sectionIds = navItems.map((item) => item.id)
-const projectTocItems = projectSections
-  .filter((section) => section.id !== 'experience')
-  .map((section) => ({
-    id: section.id,
-    label: section.title.replace(/\s+Projects?$/, ''),
-  }))
+const projectTocItems = projectSections.map((section) => ({
+  id: section.id,
+  label: section.id === 'experience' ? experienceNav.workLabel : section.title.replace(/\s+Projects?$/, ''),
+}))
 const projectTocIds = projectTocItems.map((item) => item.id)
 const projectTocTransitionMs = 420
 
@@ -20,7 +18,7 @@ export const SectionToc = memo(function SectionToc() {
   const tocListRef = useRef<HTMLOListElement | null>(null)
   const projectSublistRef = useRef<HTMLOListElement | null>(null)
   const activeLinkRef = useRef<HTMLAnchorElement | null>(null)
-  const isProjectsActive = activeId === 'projects'
+  const isProjectsActive = activeId === experienceNav.id
   const [isProjectTocRendered, setIsProjectTocRendered] = useState(isProjectsActive)
   const [isProjectTocExpanded, setIsProjectTocExpanded] = useState(isProjectsActive)
 
@@ -132,7 +130,7 @@ export const SectionToc = memo(function SectionToc() {
       <ol className="section-toc-list" ref={tocListRef}>
         {navItems.map((item) => {
           const isActive = activeId === item.id
-          const isProjectsItem = item.id === 'projects'
+          const isProjectsItem = item.id === experienceNav.id
           const linkClassName = isActive
             ? 'section-toc-link section-toc-link-active'
             : 'section-toc-link'
@@ -156,7 +154,7 @@ export const SectionToc = memo(function SectionToc() {
                 <ol
                   ref={projectSublistRef}
                   aria-hidden={!isProjectsActive}
-                  aria-label={t("프로젝트 목차")}
+                  aria-label={language === 'ko' ? '경험 목차' : 'Experience contents'}
                   className="section-toc-sublist"
                   id="section-toc-project-list"
                 >

@@ -1,0 +1,35 @@
+[
+  {
+    "title": "328명의 기여를 이름으로 기억하는 연감 — 코드 밖의 기여(Relay)와 무스팸 감사",
+    "paragraphs": [
+      "rhwp가 첫 커밋 이후 328명 이상의 기여자와 21,600건 넘는 커밋으로 성장하는 과정을 공동 관리자로 함께하며, 코드를 직접 고친 분뿐 아니라 버그 제보가 다른 기여자의 PR로 이어진 연결 고리(Relay)와 두 사람의 협업 타임라인(Duo)까지 자동 멘션 스팸 없이 이름으로 기억하고 감사를 건넬 수 있도록 ctrbute를 기획·출시했습니다."
+    ],
+    "sources": [
+      {
+        "label": "만든 이야기",
+        "href": "https://ctrbute.com/about?lang=ko"
+      },
+      {
+        "label": "rhwp 2026 연감 예시",
+        "href": "https://ctrbute.com/edwardkim/rhwp/2026?ko&v=OKTg7QiHLZcZCt6GkFncGQ"
+      },
+      {
+        "label": "출시 배경 (LinkedIn)",
+        "href": "https://www.linkedin.com/feed/update/urn:li:activity:7540989875215568896/"
+      }
+    ]
+  },
+  {
+    "title": "클라이언트 WebCodecs 24fps MP4 인코딩과 85,972건 커밋 저장소 응답 최적화",
+    "paragraphs": [
+      "서버 영상 렌더링 비용을 없애기 위해 HTML5 Canvas 2D와 WebCodecs(mediabunny 720×1280 H.264 3.6Mbps + Web Audio 128kbps 사운드트랙)로 13개 장면 스토리를 브라우저 안에서 직접 MP4로 인코딩하고, 오프라인 단일 .html 아카이브 내보내기를 함께 제공했습니다.",
+      "대규모 저장소 조회에서 발생하는 GitHub API 페이지 한도와 일시적 502 오류는 재시도·검증된 부분 반환 및 증분 사전 집계 배치로 해결해, torvalds/linux 2025년 연감(커밋 85,972건·기여자 3,751명)을 운영 환경에서 7.83~8.47초에 완전 반환했으며 자동 테스트 285건과 재생 시험 6건으로 배포 파이프라인을 검증했습니다."
+    ],
+    "sources": [
+      {
+        "label": "ctrbute 서비스",
+        "href": "https://ctrbute.com/?lang=ko"
+      }
+    ]
+  }
+]

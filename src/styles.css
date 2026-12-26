@@ -1161,14 +1161,6 @@ a:hover {
   margin-bottom: 34px;
 }
 
-.projects-section .section-title {
-  margin-bottom: 10px;
-}
-
-.projects-intro {
-  margin: 0 0 28px;
-}
-
 .project-category-list {
   display: grid;
   gap: clamp(34px, 4vw, 54px);
@@ -1775,7 +1767,7 @@ a:hover {
     max-height: 34px;
     margin-top: 0;
     padding: 0 13px 0 0;
-    overflow: hidden;
+    overflow-x: auto;
     opacity: 1;
     transform: translateY(0);
   }
