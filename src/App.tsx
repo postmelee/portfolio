@@ -5,6 +5,7 @@ import {
   Check,
   Copy,
   ExternalLink,
+  FileText,
   Mail,
 } from 'lucide-react'
 import { BulletList } from './components/BulletList'
@@ -26,6 +27,7 @@ import {
   aboutBullets,
   awards,
   contactLinks,
+  documentLinks,
   education,
   experienceNav,
   skills,
@@ -352,6 +354,12 @@ function ContactSection() {
         </Text>
         <ContactLinkList hiddenLabels={new Set(['Email'])} />
       </div>
+      <div className="contact-links-block">
+        <Text as="h3" variant="caption" className="contact-title">
+          Documents
+        </Text>
+        <DocumentLinkList />
+      </div>
     </section>
   )
 }
@@ -570,6 +578,28 @@ function ContactLinkList({
           </a>
         )
       })}
+    </div>
+  )
+}
+
+function DocumentLinkList() {
+  return (
+    <div className="contact-row">
+      {documentLinks.map((link) => (
+        <a
+          key={link.href}
+          className="contact-link"
+          aria-label={link.label}
+          title={link.label}
+          href={link.href}
+          target="_blank"
+          rel="noreferrer"
+        >
+          <FileText className="contact-icon" strokeWidth={1.8} aria-hidden="true" />
+          <span>{link.label}</span>
+          <ExternalLink className="contact-action-icon" strokeWidth={1.7} aria-hidden="true" />
+        </a>
+      ))}
     </div>
   )
 }

@@ -80,6 +80,17 @@ export const contactLinks: LinkItem[] = [
   { label: 'Medium', href: 'https://medium.com/@meleeisdeveloping' },
 ]
 
+export const documentLinks: LinkItem[] =
+  language === 'ko'
+    ? [
+        { label: '이력서 PDF', href: '/portfolio/files/resume.pdf' },
+        { label: '기술 포트폴리오 PDF', href: '/portfolio/files/portfolio-slides.pdf' },
+      ]
+    : [
+        { label: 'Resume PDF', href: '/portfolio/files/resume-en.pdf' },
+        { label: 'Portfolio Slides (KO, PDF)', href: '/portfolio/files/portfolio-slides.pdf' },
+      ]
+
 export const skills = [
   {
     title: 'Frontend',

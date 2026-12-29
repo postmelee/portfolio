@@ -2,10 +2,11 @@ import { t } from '../i18n'
 import { memo } from 'react'
 import { LanguageSwitcher } from './LanguageSwitcher'
 import {
+  FileText,
   Mail,
 } from 'lucide-react'
 import profileImage from '../assets/profile-about.jpg'
-import { contactLinks } from '../data/portfolio'
+import { contactLinks, documentLinks } from '../data/portfolio'
 import {
   GitHubLogo,
   LinkedInLogo,
@@ -35,6 +36,7 @@ const headerActionCandidates: HeaderActionCandidate[] = [
   { Icon: LinkedInLogo, href: contactHrefByLabel.get('LinkedIn'), label: 'LinkedIn' },
   { Icon: BlogIcon, href: contactHrefByLabel.get('Blog'), label: 'Blog' },
   { Icon: MediumLogo, href: contactHrefByLabel.get('Medium'), label: 'Medium' },
+  { Icon: FileText, href: documentLinks[0]?.href, label: t('이력서') },
   { Icon: Mail, href: contactHrefByLabel.get('Email'), label: 'Email' },
 ]
 

@@ -4,10 +4,11 @@ import {
   Check,
   Copy,
   ExternalLink,
+  FileText,
   Home,
   Mail,
 } from 'lucide-react'
-import { contactLinks } from '../data/portfolio'
+import { contactLinks, documentLinks } from '../data/portfolio'
 import { HeaderContent } from './Header'
 import {
   GitHubLogo,
@@ -81,6 +82,13 @@ const menuItems: MenuItem[] = [
     label: t('이메일 보내기'),
   },
 ]
+
+const documentMenuItems: MenuItem[] = documentLinks.map((doc) => ({
+  Icon: FileText,
+  external: true,
+  href: doc.href,
+  label: doc.label,
+}))
 
 export function ChromeHeader() {
   const [open, setOpen] = useState(false)
@@ -208,6 +216,15 @@ export function ChromeHeader() {
           <nav className="menu-content" aria-label={t("빠른 메뉴")}>
             <MenuSection>
               {menuItems.map((item) => (
+                <MenuRow
+                  key={item.label}
+                  item={item}
+                  onSelect={() => void handleMenuItemSelect(item)}
+                />
+              ))}
+            </MenuSection>
+            <MenuSection separated>
+              {documentMenuItems.map((item) => (
                 <MenuRow
                   key={item.label}
                   item={item}
