@@ -530,5 +530,5 @@
   "대규모 저장소 조회에서 발생하는 GitHub API 페이지 한도와 일시적 502 오류는 재시도·검증된 부분 반환 및 증분 사전 집계 배치로 해결해, torvalds/linux 2025년 연감(커밋 85,972건·기여자 3,751명)을 운영 환경에서 7.83~8.47초에 완전 반환했으며 자동 테스트 285건과 재생 시험 6건으로 배포 파이프라인을 검증했습니다.": "To handle GitHub API pagination limits and transient 502 errors on massive repositories, I paired retry/verified-partial recovery with incremental pre-aggregation, serving the 2025 torvalds/linux yearbook (85,972 commits, 3,751 contributors) in 7.83–8.47 seconds in production and verifying releases with 285 automated tests and 6 playback checks.",
   "이력서": "Resume",
   "이력서 PDF": "Resume PDF",
-  "기술 포트폴리오 PDF": "Portfolio Slides (KO, PDF)"
+  "기술 포트폴리오 PDF": "Technical Portfolio PDF"
 }

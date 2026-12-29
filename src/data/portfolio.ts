@@ -88,7 +88,7 @@ export const documentLinks: LinkItem[] =
       ]
     : [
         { label: 'Resume PDF', href: '/portfolio/files/resume-en.pdf' },
-        { label: 'Portfolio Slides (KO, PDF)', href: '/portfolio/files/portfolio-slides.pdf' },
+        { label: 'Technical Portfolio PDF', href: '/portfolio/files/portfolio-slides-en.pdf' },
       ]
 
 export const skills = [
