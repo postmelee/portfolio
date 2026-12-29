@@ -553,6 +553,13 @@
                       "text": "Slack Marketplace에 공개했습니다. 문서 원본·편집본·변환 결과는 Slack에 저장하고, 서버는 요청을 처리하는 동안 문서를 임시로 다룹니다."
                     }
                   ]
+                },
+                {
+                  "segments": [
+                    {
+                      "text": "공공·연구기관, AI·엔지니어링 기업, 교육기관 등 30+개 워크스페이스에 도입되어 620+건의 문서 변환·스레드 공유를 처리했으며(최근 30일 활성 15개 팀 중 11개 팀 반복 사용), 문서 본문·파일명·사용자 신원을 남기지 않는 비식별 단계 상태만으로 운영을 진단합니다."
+                    }
+                  ]
                 }
               ]
             }
@@ -1688,8 +1695,16 @@
                 {
                   "segments": [
                     {
-                      "text": "2026.12.26 기준 GitHub Releases에서 macOS용 DMG 파일 20개의 누적 다운로드는 16,101회입니다.",
+                      "text": "GitHub Releases의 macOS용 DMG 21개 누적 다운로드는 16,370+회이며(Windows·Linux 포함 총 17,400+회), Homebrew 설치 이벤트 480+건이 별도로 집계됐습니다.",
                       "href": "https://github.com/postmelee/alhangeul-macos/releases"
+                    }
+                  ]
+                },
+                {
+                  "segments": [
+                    {
+                      "text": "기기 식별자 없이 수집한 익명 실행·전환 이벤트 6,300+건 중 기존 설치의 버전 업데이트 전환이 3,000+건(앱 내 Sparkle 자동 업데이트 76%)을 차지했습니다.",
+                      "href": "https://github.com/postmelee/alhangeul-macos/blob/main/mydocs/tech/task_m040_453_app_execution_analytics_contract.md"
                     }
                   ]
                 },
